@@ -1,0 +1,16 @@
+Manufacturing STEP line probes in mm. Intervals measured along local probes.
+Crown blind floor 0   9.300 to 10.640   material 1.340 mm
+Sleeve radial 0   13.100 to 14.300   material 1.200 mm
+Sleeve rear land 0   0.000 to 1.730   material 1.730 mm
+Crown blind floor 1   9.300 to 10.640   material 1.340 mm
+Sleeve radial 1   13.100 to 14.300   material 1.200 mm
+Sleeve rear land 1   0.000 to 1.730   material 1.730 mm
+Plate floor 60   12.825 to 14.000   material 1.175 mm
+Plate floor 180   12.825 to 14.000   material 1.175 mm
+Plate floor 300   12.825 to 14.000   material 1.175 mm
+Ring floor lower   15.180 to 16.440   material 1.260 mm
+Ring rear land lower   0.000 to 1.020   material 1.020 mm
+Across groove to land lower   0.860 to 1.880   material 1.020 mm
+Ring floor upper   15.180 to 16.440   material 1.260 mm
+Ring rear land upper   0.000 to 1.020   material 1.020 mm
+Across groove to land upper   0.860 to 1.880   material 1.020 mm

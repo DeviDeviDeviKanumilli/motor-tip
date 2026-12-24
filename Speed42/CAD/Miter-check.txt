@@ -1,0 +1,4 @@
+18:18, right-angle, counter-rotating. Normalized spatial grid with step 0.001 in both axes.
+128805 points in the overlapping cone range. At each point the summed tooth occupancy was screened against all coupled angular phases.
+Smallest positive angular separation 1.1459 degrees. Unloaded nominal geometry only.
+This is a sampling check. Have the gear shop generate matched conjugate teeth and check contact, backlash and torque capacity.

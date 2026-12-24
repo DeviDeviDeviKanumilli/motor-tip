@@ -1,0 +1,18 @@
+# Rev F | Bench procedure
+
+The CSV contains 218 proposed runs with predictions. Measurement cells are deliberately blank. The sequence includes both directions of travel, independent joint checks, C and S bends and both signs of orthogonal bends. The additional 30° and 210° cases exercise the wire extremes. For the fixture, azimuth starts at +Z, increasing toward +Y in the fixed central housing frame.
+
+## 1. Check unloaded parts
+
+1. Inspect the socket and bevel journal relief. Measure both face gaps over a full revolution. The model has 0.30 mm nominal axial separation to the annular liner. Establish that bearing motion, runout, assembly tolerances and thermal movement together leave positive clearance. Check the Ø2.50 core in the Ø2.90 liner and inspect the smaller journal shoulder. Confirm torque transfer and retention at both terminations independently.
+2. Use the STEP or STL gauge in CAD at 1:1 in mm. Its flat base is 9 mm below the groove center. The open channel is Ø10.30, with 0.20 mm nominal radial clearance to a bare Ø9.90 sleeve. The arc is 32 mm at radius 57.30 mm. Verify dimensions after printing. Align the ends of an isolated sleeve sample with the radial faces. Keep the tabs clear. This is an unpowered comparison block, unsuitable for clamping a running shaft or proving bend radius under load.
+3. Mark the fabric at four quadrants, the fold stack and both leads at the pod exit. Give the wires and cloth separate free tails. For the model, provide at least ±5.38 mm and ±5.19 mm of travel for the leads, ±6.44 mm for the fold reference and ±12.19 mm for the skin at its most displaced generator. Include extra travel for tolerances. Check the seam and pouch separately. Keep pull loads off electrical terminations.
+4. Bend the sleeve unloaded. Measure the actual core centerline with a flexible reference or calibrated multi-view trace. Compare with 32 mm. Repeat with cloth and harness, including pressure if applicable. An axis shift of 0.5 mm can introduce 0.279 mm of path error at 32°. Inspect for buckling or pullout even when end distance is below 32 mm. Do not proceed to powered tests if anything binds, rubs, pinches, loses continuity or separates.
+
+## 2. Measure motion and load
+
+Use an instrumented fixture with guarded rotating parts, manufacturer-rated limits and power isolation for adjustments. Start straight. Sweep the rear azimuth slowly at each test amplitude, including between the logged angles. Repeat with the front neck opposed, aligned and perpendicular. Test with the actual fabric and seam crossing the nip. Capture video with a scale and record baseline and peak values, direction, pressure, load and specimen in Checks/Bench.csv. Stop on loss of control, excessive heat, wear, jamming, abrasion or electrical faults.
+
+Measure actual fabric travel divided by elapsed time at the specified load. Record combined roller torque at that same operating point. The retained targets are 42 mm/s and 0.55 kgf·cm combined. Record loaded RPM and slip separately. Compare with the same specimen straight and repeat after cycling. Define a service life and acceptable wear before endurance testing. A few successful cycles give no lifetime rating.
+
+Checks/Drive-sensitivity.csv varies assumed loaded RPM, slip and shaft efficiency independently. It retains Rev E's 1.01 kgf·cm input, 21/18 speed increase, 72% downstream efficiency and 5.78 mm effective diameter. This is arithmetic sensitivity only. The real motor curve couples speed to torque. With 10% slip, approximately 132.2 rpm is needed for 42 mm/s. At the assumed torque, the flex stage needs at least 88.24% efficiency. Simultaneous loaded performance remains unmeasured.

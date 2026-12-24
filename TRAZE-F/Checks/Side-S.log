@@ -1,0 +1,17 @@
+Release/Side-S.step: warning: solid #116396: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.002e-7 mm)
+Release/Side-S.step: warning: solid #123831: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.001e-7 mm)
+Release/Side-S.step: warning: solid #15109: 1 edges lie off their faces' surfaces by more than 0.0000002 mm: their tolerances are the gaps they have (up to 7.476e-7 mm)
+Release/Side-S.step: warning: solid #15351: 1 edges lie off their faces' surfaces by more than 0.0000002 mm: their tolerances are the gaps they have (up to 7.476e-7 mm)
+Release/Side-S.step: warning: solid #235825: 11 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 6.496e-7 mm)
+Release/Side-S.step: warning: solid #255537: 16 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 4.943e-7 mm)
+Release/Side-S.step: warning: solid #281913: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 7.476e-7 mm)
+Release/Side-S.step: warning: solid #283067: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 7.476e-7 mm)
+Release/Side-S.step: warning: solid #29988: 1 faces turned over: their loops disagree with their same_sense
+Release/Side-S.step: warning: solid #342474: 1 faces turned over: their loops disagree with their same_sense
+Release/Side-S.step: warning: solid #347866: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
+Release/Side-S.step: warning: solid #349778: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
+Release/Side-S.step: warning: solid #351690: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
+Release/Side-S.step: warning: solid #352807: 2 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.064e-7 mm)
+Release/Side-S.step: warning: solid #374425: 5 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.464e-7 mm)
+Release/Side-S.step: warning: solid #3796: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 6.376e-7 mm)
+Release/Side-S.step: warning: solid #7848: 2 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 6.685e-7 mm)

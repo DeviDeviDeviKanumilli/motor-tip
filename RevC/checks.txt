@@ -1,0 +1,16 @@
+REV C   /   All linear dimensions in mm
+79 valid solids in Ø38.10 x 154 design envelope, x = -61 to +93.
+79 valid STEP solids on reimport. Each custom STL is a single closed oriented volume.
+Static pair checks: 3081 pairs including bounding-box eliminations.
+Overlaps above 0.00001 mm³: 0 []
+Cover lift vs fixed drive, +Z at 0.5, 2, 4, 7, 10, 14, 17 mm, overlaps: []
+Sleeves include contact flats in assembly. Free OD 8.50, combined nominal squeeze 0.40.
+Motor body 34 x 12.2 x 10.2. Output 9 from front. Ø3 and Ø2 D bores.
+Motor, idler, nip X stations: -34.500, -27.017, -19.072. All gear centers 8.10.
+No spur outline crossings over 451 phases in one tooth period (0.05 degree steps).
+Gap 1.000, hook 1.500, min pocket roof 1.021. Bearing lips R14.6.
+Spiral ring groove floor thickness 1.70. PCB underside to screw heads 1.65.
+TX and RX both Ø23.50 x Ø14.50, nominal axial gap 2.30, bore Ø12.50, mouth area 122.72 mm².
+Three Ø1.12 tendon path probes passed. End tongues 2.60 deep. R13.05 tendon draw at 60 deg 13.67.
+Geometric hinge model, 0-60 degrees, both sides: peak R 18.976, minimum pitch less straight wall stack 0.138, minimum guide pitch less eyelet width 2.101 mm.
+Geometric checks only. No pull, load, cable wear, skin, induction or pressure test performed.

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.arc-env/
+.DS_Store
+*.pyc
+*.sc.bak
+.~*.lock
+/*.zip
+/tmp/
+/output/
+/TRAZE-*/Meshes/**/*.stl

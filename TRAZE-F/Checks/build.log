@@ -1,0 +1,133 @@
+{'rear': 42, 'rear_arc': 16, 'middle': 72, 'neck': 2, 'front': 32}
+interference {}
+interference {}
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-F/Release/Motor_socket.step(479 ents)  Write  Done[0m
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-F/Release/Bevel_journal.step(587 ents)  Write  Done[0m
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+Side-S checked
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-F/Release/Side-S.step(386664 ents)  Write  Done[0m
+Side-S REOPEN 168
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+Compound checked
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-F/Release/Compound.step(386608 ents)  Write  Done[0m
+Compound REOPEN 168
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+Vertical-S checked
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-F/Release/Vertical-S.step(386608 ents)  Write  Done[0m
+Vertical-S REOPEN 168
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+Reverse-C checked
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-F/Release/Reverse-C.step(386664 ents)  Write  Done[0m
+Reverse-C REOPEN 168
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+interference {}
+Straight checked
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-F/Release/Straight.step(385594 ents)  Write  Done[0m
+Straight REOPEN 168

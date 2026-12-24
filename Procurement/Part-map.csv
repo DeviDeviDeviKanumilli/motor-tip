@@ -1,0 +1,87 @@
+﻿Assembly name,Line ID,Item,Model volume mm³
+TX_23p5_14p5,25,TX shaped winding,370.80632
+RX_23p5_14p5,26,RX shaped winding,381.29096
+TX_crown_R2,28,Rigid prints,1013.9354
+Crown_M1p6_0,10,Crown locks,6.03186
+Crown_M1p6_1,10,Crown locks,6.03186
+RX_shield,28,Rigid prints,237.3624
+Service_M2_56,09,Service screws,39.87624
+Service_M2_48,09,Service screws,39.87624
+Service_M2_30,09,Service screws,39.87624
+Index_-1,06,Index pin stock,3.03101
+Index_1,06,Index pin stock,3.03101
+Idler_journal,20,Captive idler spindle,24.20597
+Idler_bronze_bush,21,Plain idler bearing,3.95635
+Bearing_bridge,28,Rigid prints,220.43367
+Cartridge_0,28,Rigid prints,12392.62615
+Cartridge_1,28,Rigid prints,11886.72631
+N20_motor,01,Retraction drive,1875.5
+Worm_1218,01,Retraction drive,2178.0
+Z_output,01,Retraction drive,18.24219
+Pinion_M05_16T,17,Input pinion,43.30218
+Idler_M05_16T,18,Idler gear,42.4891
+Shaft0,05,Roller axle blanks,54.72402
+Roller_core_0,28,Rigid prints,68.68307
+Installed_silicone_0,22,Compliant roller sleeves,391.53742
+Nip_MR52_00,03,Shielded bearings,41.2334
+Nip_MR52_01,03,Shielded bearings,41.2334
+Roller_M05_16T_0,19,Roller spur gears,46.85042
+Shaft1,05,Roller axle blanks,54.72402
+Roller_core_1,28,Rigid prints,68.68307
+Installed_silicone_1,22,Compliant roller sleeves,391.53742
+Nip_MR52_10,03,Shielded bearings,41.2334
+Nip_MR52_11,03,Shielded bearings,41.2334
+Roller_M05_16T_1,19,Roller spur gears,46.85042
+Smalley_VSM_34_S02,07,Single-turn external ring,156.59579
+Lock_MR52_0,03,Shielded bearings,41.2334
+Dowel_0,04,Collar dowels,31.41593
+Lock_MR52_1,03,Shielded bearings,41.2334
+Dowel_1,04,Collar dowels,31.41593
+Lock_MR52_2,03,Shielded bearings,41.2334
+Dowel_2,04,Collar dowels,31.41593
+Lock_MR52_3,03,Shielded bearings,41.2334
+Dowel_3,04,Collar dowels,31.41593
+Collar_lower,28,Rigid prints,4705.44513
+Collar_upper,28,Rigid prints,4606.74586
+Flange_M2_30,08,Flange and PCB screws,30.14515
+Flange_M2_120,08,Flange and PCB screws,30.14515
+Flange_M2_210,08,Flange and PCB screws,30.14515
+Flange_M2_300,08,Flange and PCB screws,30.14515
+Plate_lock_M2_0,12,Plate locks,12.56637
+Plate_lock_M2_1,12,Plate locks,12.56637
+Plate_lock_M2_2,12,Plate locks,12.56637
+PCB_M2_30,08,Flange and PCB screws,30.14515
+PCB_M2_120,08,Flange and PCB screws,30.14515
+PCB_M2_210,08,Flange and PCB screws,30.14515
+PCB_M2_300,08,Flange and PCB screws,30.14515
+Base_flange,28,Rigid prints,9032.2229
+PCB,27,Bare tip board,738.77693
+Motor_lock_0,11,Motor locks,10.0531
+Motor_lock_120,11,Motor locks,10.0531
+Motor_lock_240,11,Motor locks,10.0531
+Bulkhead,28,Rigid prints,3964.42443
+Bearing_plate,28,Rigid prints,2442.25424
+PTFE_fairlead_0,24,Rounded guide inserts,11.14371
+Planetary_0,02,All-metal winch drive,657.37826
+Motor_D_0,02,All-metal winch drive,15.29012
+Winch_drum_0,23,Winch drums,67.45803
+Tendon_0,13,Tendon line,5.91034
+PTFE_fairlead_1,24,Rounded guide inserts,11.14371
+Planetary_1,02,All-metal winch drive,657.37826
+Motor_D_1,02,All-metal winch drive,15.29012
+Winch_drum_1,23,Winch drums,67.45803
+Tendon_1,13,Tendon line,5.91034
+PTFE_fairlead_2,24,Rounded guide inserts,11.14371
+Planetary_2,02,All-metal winch drive,657.37826
+Motor_D_2,02,All-metal winch drive,15.29012
+Winch_drum_2,23,Winch drums,67.45803
+Tendon_2,13,Tendon line,5.91034
+Bellows,29,Flexible bellows,4885.65394
+Lamp_0,15,White lamp,49.84547
+Lamp_1,15,White lamp,49.84547
+Lamp_2,15,White lamp,49.84547
+Lamp_3,15,White lamp,49.84547
+Clear_window,16,Optical window,208.67244
+Dome,28,Rigid prints,6756.3442
+Camera,14,Camera candidate,2102.07075
+Terminal_space,01,Retraction drive,190.44

@@ -1,0 +1,16 @@
+﻿Line,Part,Qty,STEP in CAD folder,Request
+07,Smalley VSM-34-S02,1,Use catalog dimensions,Confirm 302 stainless single-turn option and minimum pack
+16,Clear optical window,1,RFQ_Clear_window.step,Optically clear polished PC OD16.30 thickness 1.00
+17,Integral spindle and spur,1,RFQ_Cross_spindle_16T.step,m0.5 16T face 1.05. Grind Ø3 journals. Specify retention to bevel.
+18,Idler spur,1,RFQ_Idler_M05_16T.step,20 degree nominal pressure angle M0.5 16T face 1.05 match bushing
+19,Roller spur,2,RFQ_Roller_M05_16T_0.step,20 degree nominal pressure angle M0.5 16T face 1.05 match 2 D shaft
+20,Headed spindle,1,RFQ_Idler_journal.step,Ground stainless 2 shank 6.26 long 3.40 head 0.50 thick
+21,Idler sleeve bearing,1,RFQ_Idler_bronze_bush.step,Bronze ID2.05 after installation OD3.00 length 1.05
+22,Compliant sleeve,2,RFQ_Free_sleeve.step,Supply foam and soft silicone samples at free OD7.50 ID3.50 length10.6
+23,Winch drum,3,Winch_drum_0.step,One geometry in three orientations. Confirm flat socket tooling before quoting
+24,Fairlead,3,RFQ_PTFE_fairlead_0.step,PTFE with radiused entry and exit
+25,TX winding,1,RFQ_TX_23p5_14p5.step,Envelope only. Request matched pair feasibility and electrical design
+26,RX winding,1,RFQ_RX_23p5_14p5.step,Envelope only. Request matched pair feasibility and electrical design
+44,Bevel input,1,RFQ_Bevel_input_21T.step,"Request conjugate tooth design, retention and verified ≥0.10 N·m input rating at 140 rpm. Check thrust, backlash and contact. STEP sets envelope only."
+44,Bevel output,1,RFQ_Bevel_output_18T.step,"Request conjugate tooth design, retention and verified ≥0.10 N·m input rating at 140 rpm. Check thrust, backlash and contact. STEP sets envelope only."
+45,Keyed motor plate,1,RFQ_Keyed_motor_plate.step,"Verify face boss, tap depth and hole spacing on motor sample."

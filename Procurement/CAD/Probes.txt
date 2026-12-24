@@ -1,0 +1,20 @@
+IFSelect_ReturnStatus.IFSelect_RetDone
+reimport ok
+TX pair 0-0 []
+TX pair 0-1 []
+TX pair 0-2 []
+TX pair 1-0 []
+TX pair 1-1 []
+TX pair 1-2 []
+Cartridge_0 stock removed vs finished 0.0
+Cartridge_1 stock removed vs finished 0.0
+Bulkhead stock removed vs finished 0.0
+Dome stock removed vs finished 0.0
+Base_flange stock removed vs finished 0.0
+N20_motor (-64.0, -11.61950419382, -5.0, -48.5, 0.480495806173, 5.0)
+Worm_1218 (-48.5, -11.61950419382, -5.0, -30.5, 0.480495806173, 5.0)
+Motor_D_0 (34.0, 8.200000000000001, -1.85, 38.0, 11.9, 1.85)
+Idler_journal (-28.71657578665, -4.169768391669, 5.7, -25.31657578665, -0.7697683916690001, 12.46)
+Planetary_0 (10.75, 7.050000000000001, -3.0, 34.0, 13.05, 3.0)
+Winch_drum_0 (34.8499999, 8.049999900000001, -2.0000001, 43.85, 12.0500001, 2.0000001)
+Terminal_space (-68.5, -10.16950419382, -2.3, -64.0, -0.9695041938269995, 2.3)

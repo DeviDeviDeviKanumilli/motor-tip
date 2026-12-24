@@ -1,0 +1,25 @@
+{
+  "poses": 2076481,
+  "S_cases": 5760,
+  "rear_bound": 15.945511522884733,
+  "front_bound": 6.5204220776096715,
+  "end_groups_bound": 82.11593360049439,
+  "conservative_radial_bounds": {
+    "pod": 27.20575790645124,
+    "steering": 26.940768369669478,
+    "bridge": 27.20575790645124,
+    "neck": 26.799347006970155
+  },
+  "shaft_change": -0.0,
+  "chord": 32.00000000000002,
+  "wire0": 5.3778831980793775,
+  "wire1": 5.186911465047185,
+  "rear_overlength": 0,
+  "overlength_32": 0,
+  "net_max_deg": 56.0,
+  "S_failures": 0,
+  "fold_travel": 6.433704844146439,
+  "skin_travel": 12.18631005871975,
+  "fold_edge_relative": 2.5257314915114577,
+  "skin_differential": 18.151424220741028
+}

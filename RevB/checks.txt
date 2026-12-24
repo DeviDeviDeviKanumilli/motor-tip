@@ -1,0 +1,14 @@
+Rev B straight, nominal, mm
+68 solids within diameter 38.10 and axial design envelope 145.0
+68 valid solids after STEP import. Each custom STL is a single oriented volume.
+Static intersections above 1e-5 mm^3: []
+No spur outline crossings over 451 phases in one tooth period (0.05 degree steps).
+Geometric hinge model, 0-60 degrees, both sides: peak R 18.684, minimum pitch less straight wall stack 1.382, minimum guide pitch less eyelet width 3.114 mm.
+Minimum bearing radial gap 1.000. Hook 1.500. Enclosed bearing pocket minimum cover 1.021.
+Groove and crown keep-out probes passed. Three diameter 1.24 tendon probes clear through plate, bellows and nose.
+TX entrance R2, bore 12.4, area 120.76 mm^2 before funnel.
+60 deg geometric screen only, no mechanical load or contact simulation
+Inside pitch 3.874 versus nominal two-wall axial stack 2.394
+Outside pitch 16.126 versus unfolded flank length 18.195
+Tendon draw at R14.5 = 15.184
+

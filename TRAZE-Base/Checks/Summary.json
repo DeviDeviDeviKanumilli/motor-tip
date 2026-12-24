@@ -1,0 +1,56 @@
+{
+  "Station": {
+    "closed": 140,
+    "extent_mm": [
+      399.0,
+      287.0,
+      215.00000000000003
+    ],
+    "max_volume_difference_mm3": 0.01725863561296137
+  },
+  "Inside": {
+    "closed": 76,
+    "extent_mm": [
+      399.0,
+      287.0,
+      142.5
+    ],
+    "max_volume_difference_mm3": 0.0004949853341713606
+  },
+  "Air_train": {
+    "closed": 63,
+    "extent_mm": [
+      283.0,
+      61.0,
+      197.00000000000003
+    ],
+    "max_volume_difference_mm3": 0.01725863561296137
+  },
+  "Pump": {
+    "closed": 24,
+    "extent_mm": [
+      125.0,
+      50.0,
+      110.00000000000001
+    ],
+    "max_volume_difference_mm3": 0.0004949853341713606
+  },
+  "Reel": {
+    "closed": 23,
+    "extent_mm": [
+      255.0,
+      193.00000000000003,
+      124.5
+    ],
+    "max_volume_difference_mm3": 0.00047827688831603155
+  },
+  "Liquid": {
+    "closed": 13,
+    "extent_mm": [
+      70.0,
+      69.0,
+      88.0
+    ],
+    "max_volume_difference_mm3": 0.00047827689559198916
+  }
+}

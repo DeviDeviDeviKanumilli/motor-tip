@@ -1,0 +1,1 @@
+22 individual millimetre STL / STEP pairs. Each STL is one watertight, consistently oriented volume. Each reimported STEP is one valid solid. Each mesh volume is within 0.5% of its matching B-rep. Production pilots require finishing per Print_list.csv.

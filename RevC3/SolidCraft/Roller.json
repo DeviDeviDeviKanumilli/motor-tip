@@ -1,0 +1,7 @@
+[
+{"command":"parameters.add","params":{"name":"span","expression":"10.6 mm"}},
+{"command":"solid.cylinder","params":{"name":"Roller blank","diameter":3.5,"height":"span"}},
+{"command":"solid.cylinder","params":{"name":"Shaft bore","diameter":2,"base":[0,0,-1],"height":"span+2","operation":"cut"}},
+{"command":"inspect.holes","params":{}},
+{"command":"inspect.measure","params":{}}
+]

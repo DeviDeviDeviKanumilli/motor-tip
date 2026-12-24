@@ -1,0 +1,18 @@
+Part,Material,Qty,Volume mm3,STL triangles,Finish after printing
+TX_crown_R2,Rigid PETG,1,1013.94,31584,
+RX_shield,Rigid PETG,1,237.36,13316,
+Bearing_bridge,Rigid PETG,1,220.43,3348,
+Cartridge_0,Rigid PETG,1,5286.82,34526,3 x M2x0.4; 1 x M1.6x0.35
+Cartridge_1,Rigid PETG,1,4841.41,32286,1 x M1.6x0.35; Finish idler socket to actual Ø2 dowel fit
+Roller_core_0,Rigid PETG,1,68.68,1184,
+Roller_core_1,Rigid PETG,1,68.68,1184,
+Collar_lower,Rigid PETG,1,4714.75,13008,2 x M2x0.4; Finish tangential pilots for retained Ø2 dowels
+Collar_upper,Rigid PETG,1,4616.05,13008,2 x M2x0.4; Finish tangential pilots for retained Ø2 dowels
+Base_flange,Rigid PETG,1,9048.06,21604,4 x M2x0.4 PCB
+Bulkhead,Rigid PETG,1,3988.84,9522,3 x M1.6x0.35 radial
+Bearing_plate,Rigid PETG,1,2451.61,10150,"3 x M2x0.4 radial blind, retain flat stops"
+Winch_drum_0,Machined,1,70.8,2296,
+Winch_drum_1,Machined,1,70.8,2296,
+Winch_drum_2,Machined,1,70.8,2296,
+Bellows,Foaming LW-PEBA,1,4885.65,36448,
+Dome,Rigid PETG,1,6804.97,18572,

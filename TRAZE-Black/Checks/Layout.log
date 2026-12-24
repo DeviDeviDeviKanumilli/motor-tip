@@ -1,0 +1,4 @@
+CAD/Layout.step: warning: solid #37939: 2 faces turned over: their loops disagree with their same_sense
+CAD/Layout.step: warning: solid #51949: 2 faces turned over: their loops disagree with their same_sense
+CAD/Layout.step: warning: solid #56310: 1 faces turned over: their loops disagree with their same_sense
+CAD/Layout.step: warning: solid #56802: 3 faces turned over: their loops disagree with their same_sense
