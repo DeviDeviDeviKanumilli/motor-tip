@@ -1,0 +1,18 @@
+CAD/System.step: warning: solid #140753: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 6.376e-7 mm)
+CAD/System.step: warning: solid #144805: 2 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 6.685e-7 mm)
+CAD/System.step: warning: solid #152066: 1 edges lie off their faces' surfaces by more than 0.0000002 mm: their tolerances are the gaps they have (up to 7.476e-7 mm)
+CAD/System.step: warning: solid #152308: 1 edges lie off their faces' surfaces by more than 0.0000002 mm: their tolerances are the gaps they have (up to 7.476e-7 mm)
+CAD/System.step: warning: solid #253180: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.002e-7 mm)
+CAD/System.step: warning: solid #25655: 2 faces turned over: their loops disagree with their same_sense
+CAD/System.step: warning: solid #260615: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.001e-7 mm)
+CAD/System.step: warning: solid #372609: 10 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 6.493e-7 mm)
+CAD/System.step: warning: solid #392321: 15 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 4.943e-7 mm)
+CAD/System.step: warning: solid #418697: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 7.476e-7 mm)
+CAD/System.step: warning: solid #419882: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 7.476e-7 mm)
+CAD/System.step: warning: solid #43083: 1 faces turned over: their loops disagree with their same_sense
+CAD/System.step: warning: solid #43575: 3 faces turned over: their loops disagree with their same_sense
+CAD/System.step: warning: solid #483815: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
+CAD/System.step: warning: solid #485727: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
+CAD/System.step: warning: solid #487639: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
+CAD/System.step: warning: solid #488756: 2 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.064e-7 mm)
+CAD/System.step: warning: solid #510374: 5 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.464e-7 mm)

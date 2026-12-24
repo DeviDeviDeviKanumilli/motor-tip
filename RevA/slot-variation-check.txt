@@ -1,5 +1,0 @@
-Containment passed: diameter 38.1 mm, design length 145 mm. Slot probes clear.
-57 valid single solids. STEP reimport count verified. STL volumes closed and oriented.
-Slot area 128.42 mm2
-Nominal lock gap 1.00 mm and overlap 1.20 mm
-Static overlapping pairs above 0.00001 mm3: []

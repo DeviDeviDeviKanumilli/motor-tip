@@ -1,0 +1,52 @@
+removed cc 575.3705525544783
+base 187
+overlaps {}
+reverse lid and rack rejected; rack boss projections clear
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-Lite/CAD/Base.step(130699 ents)  Write  Done[0m
+verified Base 187
+stowed fit
+overlaps {}
+tip lift clear with bands removed
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-Lite/CAD/Stowed.step(516335 ents)  Write  Done[0m
+verified Stowed 355
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-Lite/CAD/Access.step(492063 ents)  Write  Done[0m
+verified Access 333
+span checks 15
+overlaps {}
+overlaps {}
+overlaps {}
+overlaps {}
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-Lite/CAD/System.step(522613 ents)  Write  Done[0m
+verified System 367

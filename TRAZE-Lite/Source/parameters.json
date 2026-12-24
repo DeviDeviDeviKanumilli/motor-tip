@@ -1,0 +1,6 @@
+{
+ "case_wall":4.0, "lid_clearance_diameter":6.4, "lid_key_shift":14,
+ "lid_pocket_depth":4.5, "roll_radius":45.5, "fold_y":5.95,
+ "rack_axis_y":85, "rack_axis_z":168, "rack_clearance":0.75,
+ "exposed_link":240, "nozzle_height":83, "display_tilt":38, "slot_length":126
+}

@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TRAZE Lite | Assembly review</title>
+<style>
+*{box-sizing:border-box}body{margin:4% auto;max-width:1270px;color:#e9edef;background:#151719;font:16px/1.55 system-ui;padding:0 4%}header,nav,article,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}small{letter-spacing:.11em;color:#b2b9ba;font-size:12px;font-weight:600}h1{font-size:31px;letter-spacing:.125em;margin:10px 0}em{color:#bac0c1;font-style:normal;font-weight:350}nav{justify-content:flex-start;gap:4px}button{color:#bec4c6;background:transparent;border:1px solid transparent;border-radius:5px;padding:8px 15px;font:inherit;cursor:pointer}button.on{background:#34383b;color:white;border-color:#575e62}button:hover{border-color:#b1b7ba}main{display:grid;grid-template-columns:2.2fr 1fr;align-items:center;gap:4%;margin:20px 0 30px}img{width:100%;border-radius:8px;display:block}h2{font-size:29px;letter-spacing:-.03em;margin:9px 0;line-height:1.13}p{color:#c1c9cb}a{color:#fff;text-underline-offset:4px}section a{display:inline-block;padding:9px 15px;border-radius:4px;text-decoration:none;background:#eee;color:#17191a;margin:6px}section a:first-child{margin-left:0}section a+a{background:#353b3e;color:white}article{padding:12px 0;border-top:1px solid #42484b}footer{margin-top:28px;font-size:14px}aside{color:#d7c7aa;margin:20px 0;border-left:3px solid #cf9242;padding-left:14px} @media(max-width:800px){main{display:block}section{margin-top:20px}button{padding:6px 7px}}
+</style>
+<header><h1>TRAZE <em>LITE</em></h1><small>ASSEMBLY REVIEW &nbsp; / &nbsp; MILLIMETRES</small></header>
+<nav></nav><main><img id="photo" alt="TRAZE Lite"><section><small id="stat"></small><h2 id="title"></h2><p id="note"></p><div id="links"></div></section></main>
+<article><b>Closed station</b>403 × 310 × 301 mm including outlet cap and screen</article>
+<article><b>Storage</b>Rev F tip in a removable two-saddle rack</article>
+<article><b>Deployment</b>240 mm modeled textile span · 879 mm overall</article>
+<article><b>Base only</b><span><a href="CAD/Base.sc">SolidCraft</a> &nbsp; <a href="CAD/Base.step">STEP</a></span></article>
+<aside>Unpressurized mechanical study. Loaded motion, sealing, control electronics, lift strength and deployment transitions need physical verification.</aside>
+<footer><a href="README.md">Design notes</a><a href="Source/parameters.json">Parameters</a><a href="Engineering/Design-matrix.csv">Functional requirements</a><a href="Engineering/DFMA.csv">Part decisions</a><a href="Checks/Summary.json">Geometry checks</a></footer>
+<script>
+const views=[
+['System','Deployed','367 SOLIDS','Complete assembly','The outlet and the tip share an 83 mm axis height. The guide flange surrounds the moving fabric. The two smaller fittings are blank plugs.','System'],
+['Stowed','Closed','355 SOLIDS','Portable station','The slotted end panels replace the folding handle. A tilted display, joystick, dial and stop button share the removable lid. The rack carries the tip inside.','Stowed'],
+['Access','Cover off','333 SOLIDS','Tip storage','Two saddles support the tip behind the chamber. Remove the bands to lift the tip vertically. Rack notches clear the lid bosses.','Access'],
+['Exposed','Inside','SELECTIVE VISIBILITY','Drive and textile path','The case, control lid, storage rack, pressure shell and selected skin layers are hidden in this view. Both links open the complete deployed model.','System']]
+const get=n=>document.getElementById(n)
+views.forEach(([image,label,stat,title,note,file],i)=>{let b=document.createElement('button');b.textContent=label;b.onclick=()=>{document.querySelectorAll('button').forEach(j=>j.className='');b.className='on';get('photo').src='Views/'+image+'.png';get('photo').alt=title;get('stat').textContent=stat;get('title').textContent=title;get('note').textContent=note;get('links').innerHTML='<a href="CAD/'+file+'.sc">SolidCraft</a><a href="CAD/'+file+'.step">STEP</a>'};document.querySelector('nav').append(b);if(i===0)b.click()})
+</script></html>

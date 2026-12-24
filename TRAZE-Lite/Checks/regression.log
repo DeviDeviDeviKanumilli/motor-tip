@@ -1,0 +1,7 @@
+removed cc 547.6772759034355
+base 187
+overlaps {}
+reverse lid and rack rejected; rack boss projections clear
+invariant envelopes and volumes ['Spindle', 'Pressure_shell', 'Lid_screw_00', 'Inlet_bulkhead', 'Nozzle', 'Shaft_seal', 'Payout_motor_12V', 'Battery_12V_space', 'Guide_fix_0', 'Panel', 'Fold_exit', 'Coupling', 'Gearhead', 'Blind_bushing']
+test inputs {'case_wall': 4.5, 'lid_clearance_diameter': 6.6, 'lid_key_shift': 15, 'lid_pocket_depth': 4.0, 'roll_radius': 44, 'fold_y': 5.95, 'rack_axis_y': 86, 'rack_axis_z': 168, 'rack_clearance': 0.75, 'exposed_link': 240, 'nozzle_height': 83, 'display_tilt': 34, 'slot_length': 134}
+PASS

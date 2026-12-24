@@ -1,6 +1,0 @@
-RevC3/Tip.step: warning: solid #135290: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.002e-7 mm)
-RevC3/Tip.step: warning: solid #142609: 1 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.001e-7 mm)
-RevC3/Tip.step: warning: solid #161038: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
-RevC3/Tip.step: warning: solid #162685: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
-RevC3/Tip.step: warning: solid #164332: 3 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.656e-7 mm)
-RevC3/Tip.step: warning: solid #165352: 2 edges lie off their faces' surfaces by more than 0.0000001 mm: their tolerances are the gaps they have (up to 1.064e-7 mm)

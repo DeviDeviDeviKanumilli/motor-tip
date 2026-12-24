@@ -1,0 +1,390 @@
+Assembly,CAD solid,ID,BOM item
+Black,Badge,B45,Front graphics kit
+Black,Badge_A,B45,Front graphics kit
+Black,Badge_E,B45,Front graphics kit
+Black,Badge_R,B45,Front graphics kit
+Black,Badge_T,B45,Front graphics kit
+Black,Badge_Z,B45,Front graphics kit
+Black,Battery_12V_space,B49,Battery pack
+Black,Blind_bushing,B11,Blind bushing
+Black,Bulkhead_nut,B26,Inlet bulkhead kit
+Black,Cable_adapter,B32,Electrical feedthrough kit
+Black,Cable_gland,B32,Electrical feedthrough kit
+Black,Cable_locknut,B32,Electrical feedthrough kit
+Black,Clamp_drive,B19,Vine clamp
+Black,Clear_cover,B34,Peristaltic pump
+Black,Coil_nut,B29,Solenoid vent kit
+Black,Control_bezel,B37,Control fascia
+Black,Control_ribbon,B42,Internal harness set
+Black,Corner_cap_0,B59,Upper corner caps
+Black,Corner_cap_1,B59,Upper corner caps
+Black,Corner_cap_2,B59,Upper corner caps
+Black,Corner_cap_3,B59,Upper corner caps
+Black,Coupling,B13,Coupler
+Black,Cover_boss_0,B43,Case shell
+Black,Cover_boss_1,B43,Case shell
+Black,Cover_boss_2,B43,Case shell
+Black,Cover_boss_3,B43,Case shell
+Black,Cover_boss_4,B43,Case shell
+Black,Cover_boss_5,B43,Case shell
+Black,Cover_fastener_0,B52,Outer lid fasteners
+Black,Cover_fastener_1,B52,Outer lid fasteners
+Black,Cover_fastener_2,B52,Outer lid fasteners
+Black,Cover_fastener_3,B52,Outer lid fasteners
+Black,Cover_fastener_4,B52,Outer lid fasteners
+Black,Cover_fastener_5,B52,Outer lid fasteners
+Black,Cover_reveal,B54,Cover surround
+Black,DC_extension,B41,Power inlet kit
+Black,Deck,B03,Deck
+Black,Deck_screw_0,B02,Chamber deck screws
+Black,Deck_screw_1,B02,Chamber deck screws
+Black,Deck_screw_2,B02,Chamber deck screws
+Black,Deck_screw_3,B02,Chamber deck screws
+Black,Delivery_hose,B24,Discharge hose set
+Black,Demand_knob,B40,Control dial
+Black,Dial_face,B31,Gauge kit
+Black,Dial_grip_0,B40,Control dial
+Black,Dial_grip_1,B40,Control dial
+Black,Dial_grip_10,B40,Control dial
+Black,Dial_grip_11,B40,Control dial
+Black,Dial_grip_12,B40,Control dial
+Black,Dial_grip_13,B40,Control dial
+Black,Dial_grip_14,B40,Control dial
+Black,Dial_grip_15,B40,Control dial
+Black,Dial_grip_2,B40,Control dial
+Black,Dial_grip_3,B40,Control dial
+Black,Dial_grip_4,B40,Control dial
+Black,Dial_grip_5,B40,Control dial
+Black,Dial_grip_6,B40,Control dial
+Black,Dial_grip_7,B40,Control dial
+Black,Dial_grip_8,B40,Control dial
+Black,Dial_grip_9,B40,Control dial
+Black,Dial_mark_0,B31,Gauge kit
+Black,Dial_mark_1,B31,Gauge kit
+Black,Dial_mark_10,B31,Gauge kit
+Black,Dial_mark_2,B31,Gauge kit
+Black,Dial_mark_3,B31,Gauge kit
+Black,Dial_mark_4,B31,Gauge kit
+Black,Dial_mark_5,B31,Gauge kit
+Black,Dial_mark_6,B31,Gauge kit
+Black,Dial_mark_7,B31,Gauge kit
+Black,Dial_mark_8,B31,Gauge kit
+Black,Dial_mark_9,B31,Gauge kit
+Black,Diaphragm_motor,B22,Diaphragm pump
+Black,Digital_sensor,B28,Chamber sensor kit
+Black,Discharge_elbow,B24,Discharge hose set
+Black,Discharge_riser,B24,Discharge hose set
+Black,Edge_guard_0,B46,Corner boots
+Black,Edge_guard_1,B46,Corner boots
+Black,Edge_guard_2,B46,Corner boots
+Black,Edge_guard_3,B46,Corner boots
+Black,Electronics_envelope,B36,Controller and enclosure
+Black,Encoder_cap,B15,Payout gearmotor with encoder
+Black,Exhaust_silencer,B30,Exhaust silencer
+Black,Face_gasket,B06,Chamber gasket
+Black,Filter_cap,B23,Air inlet filter kit
+Black,Flange_0,B09,Spool set
+Black,Flange_1,B09,Spool set
+Black,Flank_0,B47,Side ribs
+Black,Flank_1,B47,Side ribs
+Black,Flank_2,B47,Side ribs
+Black,Flank_3,B47,Side ribs
+Black,Flash_0,B45,Front graphics kit
+Black,Flash_1,B45,Front graphics kit
+Black,Flash_2,B45,Front graphics kit
+Black,Flat_payout,B10,Vine textile
+Black,Fold_exit,B10,Vine textile
+Black,Fold_transition,B10,Vine textile
+Black,Folding_arm_0,B61,Handle assembly
+Black,Folding_arm_1,B61,Handle assembly
+Black,Gauge_adapter,B31,Gauge kit
+Black,Gauge_locknut,B31,Gauge kit
+Black,Gauge_window,B53,Gauge window
+Black,Gearhead,B15,Payout gearmotor with encoder
+Black,Gland_cap,B32,Electrical feedthrough kit
+Black,Grip_band_0,B61,Handle assembly
+Black,Grip_band_1,B61,Handle assembly
+Black,Handle_clevis_0,B57,Handle clevises
+Black,Handle_clevis_1,B57,Handle clevises
+Black,Handle_fix_0_0,B56,Handle fasteners
+Black,Handle_fix_0_1,B56,Handle fasteners
+Black,Handle_fix_1_0,B56,Handle fasteners
+Black,Handle_fix_1_1,B56,Handle fasteners
+Black,Head_fastener_0,B22,Diaphragm pump
+Black,Head_fastener_1,B22,Diaphragm pump
+Black,Head_fastener_2,B22,Diaphragm pump
+Black,Head_fastener_3,B22,Diaphragm pump
+Black,Head_housing,B22,Diaphragm pump
+Black,Hose_clamp,B19,Vine clamp
+Black,Inlet_bulkhead,B26,Inlet bulkhead kit
+Black,Inlet_filter,B23,Air inlet filter kit
+Black,Intake_stem,B23,Air inlet filter kit
+Black,Isolation_pad,B20,Pump isolation pad
+Black,Isolator_0,B01,Feet
+Black,Isolator_1,B01,Feet
+Black,Isolator_2,B01,Feet
+Black,Isolator_3,B01,Feet
+Black,Knob_index,B40,Control dial
+Black,Lid_rail_0,B60,Top rails
+Black,Lid_rail_1,B60,Top rails
+Black,Lid_screw_00,B04,Chamber cover screws
+Black,Lid_screw_01,B04,Chamber cover screws
+Black,Lid_screw_02,B04,Chamber cover screws
+Black,Lid_screw_03,B04,Chamber cover screws
+Black,Lid_screw_04,B04,Chamber cover screws
+Black,Lid_screw_05,B04,Chamber cover screws
+Black,Lid_screw_06,B04,Chamber cover screws
+Black,Lid_screw_07,B04,Chamber cover screws
+Black,Lid_screw_08,B04,Chamber cover screws
+Black,Lid_screw_09,B04,Chamber cover screws
+Black,Lid_screw_10,B04,Chamber cover screws
+Black,Lid_screw_11,B04,Chamber cover screws
+Black,Lift_off_cover,B55,Outer lid
+Black,Liquid_bracket,B33,Liquid pump bracket
+Black,Liquid_drive,B42,Internal harness set
+Black,Liquid_loop,B35,Pump tube set
+Black,Liquid_motor,B34,Peristaltic pump
+Black,Liquid_race,B34,Peristaltic pump
+Black,Liquid_stub_0,B35,Pump tube set
+Black,Liquid_stub_1,B35,Pump tube set
+Black,Liquid_terminal,B34,Peristaltic pump
+Black,Monocoque,B43,Case shell
+Black,Motor_encoder_loom,B42,Internal harness set
+Black,Motor_output,B15,Payout gearmotor with encoder
+Black,Motor_saddle,B16,Motor saddle
+Black,Nonreturn_valve,B25,Air check valve
+Black,Nozzle,B17,Outlet nozzle
+Black,Outlet_pull,B44,Outlet protector
+Black,Outlet_trim,B44,Outlet protector
+Black,Overmold,B61,Handle assembly
+Black,Pack_lead,B51,Battery connection kit
+Black,Pack_socket,B51,Battery connection kit
+Black,Pack_strap_158,B50,Battery straps
+Black,Pack_strap_88,B50,Battery straps
+Black,Pack_tray,B48,Battery cradle
+Black,Panel,B37,Control fascia
+Black,Panel_gland_0,B42,Internal harness set
+Black,Panel_gland_1,B42,Internal harness set
+Black,Panel_gland_2,B42,Internal harness set
+Black,Panel_inlet_0,B42,Internal harness set
+Black,Panel_inlet_1,B42,Internal harness set
+Black,Payout_motor_12V,B15,Payout gearmotor with encoder
+Black,Peristaltic_roller_0,B34,Peristaltic pump
+Black,Peristaltic_roller_1,B34,Peristaltic pump
+Black,Peristaltic_roller_2,B34,Peristaltic pump
+Black,Pivot_0,B58,Pivot pins
+Black,Pivot_1,B58,Pivot pins
+Black,Pointer,B31,Gauge kit
+Black,Port_dust_cap,B44,Outlet protector
+Black,Power_entry,B41,Power inlet kit
+Black,Pressure_gauge,B31,Gauge kit
+Black,Pressure_shell,B05,Reel chamber
+Black,Pump_backplate,B34,Peristaltic pump
+Black,Pump_fixing_0,B21,Pump mount screws
+Black,Pump_fixing_1,B21,Pump mount screws
+Black,Pump_fixing_2,B21,Pump mount screws
+Black,Pump_fixing_3,B21,Pump mount screws
+Black,Pump_foot,B22,Diaphragm pump
+Black,Pump_port_0,B22,Diaphragm pump
+Black,Pump_port_1,B22,Diaphragm pump
+Black,Pump_power,B42,Internal harness set
+Black,Reel_core,B09,Spool set
+Black,Relief_adapter,B27,Relief valve and adapter
+Black,Relief_bonnet,B27,Relief valve and adapter
+Black,Relief_locknut,B27,Relief valve and adapter
+Black,Relief_rib_0,B27,Relief valve and adapter
+Black,Relief_rib_1,B27,Relief valve and adapter
+Black,Relief_rib_2,B27,Relief valve and adapter
+Black,Relief_valve,B27,Relief valve and adapter
+Black,Rotor,B34,Peristaltic pump
+Black,Screen,B38,Display
+Black,Seal_band,B18,Nozzle seal
+Black,Seal_retainer,B12,Rotary seal kit
+Black,Sealed_feedthrough,B32,Electrical feedthrough kit
+Black,Sensor_adapter,B28,Chamber sensor kit
+Black,Sensor_connector,B28,Chamber sensor kit
+Black,Sensor_locknut,B28,Chamber sensor kit
+Black,Service_lid,B07,Chamber lid
+Black,Shaft_seal,B12,Rotary seal kit
+Black,Spindle,B08,Reel spindle
+Black,Stop_base,B39,Stop switch
+Black,Stop_button,B39,Stop switch
+Black,Thrust_washer,B14,Thrust washer
+Black,Transducer_lead,B42,Internal harness set
+Black,Valve_plate,B22,Diaphragm pump
+Black,Vent_adapter,B29,Solenoid vent kit
+Black,Vent_block,B29,Solenoid vent kit
+Black,Vent_coil_12V,B29,Solenoid vent kit
+Black,Vent_lead,B42,Internal harness set
+Black,Vent_locknut,B29,Solenoid vent kit
+Black,Vent_plug,B29,Solenoid vent kit
+Black,Vine_stub,B10,Vine textile
+Black,Wound_51mm_tail,B10,Vine textile
+Tip F,Bearing_bridge,T28,Rigid prints
+Tip F,Bearing_plate,T28,Rigid prints
+Tip F,Bellows,T29,Flexible bellows
+Tip F,Bevel_input_21T,T44,Matched bevel gears
+Tip F,Bevel_journal,T54,Input journal
+Tip F,Bevel_output_18T,T44,Matched bevel gears
+Tip F,Bulkhead,T28,Rigid prints
+Tip F,Cable_swage,T49,Flexible drive shaft
+Tip F,Camera,T14,Camera candidate
+Tip F,Clear_window,T16,Optical window
+Tip F,Collar_lower,T28,Rigid prints
+Tip F,Collar_upper,T28,Rigid prints
+Tip F,Cross_MR63ZZ_0,T43,Spindle and journal bearings
+Tip F,Cross_MR63ZZ_1,T43,Spindle and journal bearings
+Tip F,Cross_spindle_16T,T17,Integral cross spindle
+Tip F,Crown_M1p6_0,T10,Crown locks
+Tip F,Crown_M1p6_1,T10,Crown locks
+Tip F,Dome,T28,Rigid prints
+Tip F,Dowel_0,T04,Collar dowels
+Tip F,Dowel_1,T04,Collar dowels
+Tip F,Dowel_2,T04,Collar dowels
+Tip F,Dowel_3,T04,Collar dowels
+Tip F,Face_M2_0,T08,"Flange, PCB and motor screws"
+Tip F,Face_M2_1,T08,"Flange, PCB and motor screws"
+Tip F,Flange_M2_120,T08,"Flange, PCB and motor screws"
+Tip F,Flange_M2_210,T08,"Flange, PCB and motor screws"
+Tip F,Flange_M2_30,T08,"Flange, PCB and motor screws"
+Tip F,Flange_M2_300,T08,"Flange, PCB and motor screws"
+Tip F,Flex_neck,T55,Articulated neck
+Tip F,Flex_spine,T57,Flex reinforcement
+Tip F,Folded_tube,T47,"Vine skin, seam and pouch"
+Tip F,Folded_tube_bend,T47,"Vine skin, seam and pouch"
+Tip F,Folded_tube_pod,T47,"Vine skin, seam and pouch"
+Tip F,Folded_tube_tail,T47,"Vine skin, seam and pouch"
+Tip F,GMP16_64_planetary,T01,Retraction drive
+Tip F,GMP16_D_output,T01,Retraction drive
+Tip F,GMP16_motor,T01,Retraction drive
+Tip F,Gather_transition,T47,"Vine skin, seam and pouch"
+Tip F,Guard_motor,T52,Motor guard
+Tip F,Guide_A,T59,Sliding lead guide
+Tip F,Guide_B,T59,Sliding lead guide
+Tip F,Idler_M05_16T,T18,Idler gear
+Tip F,Idler_bronze_bush,T21,Plain idler bearing
+Tip F,Idler_journal,T20,Captive idler spindle
+Tip F,Index_-1,T06,Index pin stock
+Tip F,Index_1,T06,Index pin stock
+Tip F,Input_MR63_0,T43,Spindle and journal bearings
+Tip F,Input_MR63_1,T43,Spindle and journal bearings
+Tip F,Input_carrier,T53,Bearing carrier
+Tip F,Installed_silicone_0,T22,Compliant roller sleeves
+Tip F,Installed_silicone_1,T22,Compliant roller sleeves
+Tip F,Inversion_skin,T47,"Vine skin, seam and pouch"
+Tip F,Inversion_skin_bend,T47,"Vine skin, seam and pouch"
+Tip F,Inversion_skin_pod,T47,"Vine skin, seam and pouch"
+Tip F,Inversion_skin_tail,T47,"Vine skin, seam and pouch"
+Tip F,Keyed_motor_plate,T45,Keyed motor plate
+Tip F,Lamp_0,T15,White lamp
+Tip F,Lamp_1,T15,White lamp
+Tip F,Lamp_2,T15,White lamp
+Tip F,Lamp_3,T15,White lamp
+Tip F,Lock_MR52_0,T03,Shielded bearings
+Tip F,Lock_MR52_1,T03,Shielded bearings
+Tip F,Lock_MR52_2,T03,Shielded bearings
+Tip F,Lock_MR52_3,T03,Shielded bearings
+Tip F,Motor_D_0,T02,All-metal winch drive
+Tip F,Motor_D_1,T02,All-metal winch drive
+Tip F,Motor_D_2,T02,All-metal winch drive
+Tip F,Motor_cradle_0,T28,Rigid prints
+Tip F,Motor_cradle_1,T28,Rigid prints
+Tip F,Motor_lead_0,T42,"Joining, wiring and sealing"
+Tip F,Motor_lead_1,T42,"Joining, wiring and sealing"
+Tip F,Motor_lock_0,T11,Motor locks
+Tip F,Motor_lock_120,T11,Motor locks
+Tip F,Motor_lock_240,T11,Motor locks
+Tip F,Motor_socket,T51,Motor socket
+Tip F,Nip_MR52_00,T03,Shielded bearings
+Tip F,Nip_MR52_01,T03,Shielded bearings
+Tip F,Nip_MR52_10,T03,Shielded bearings
+Tip F,Nip_MR52_11,T03,Shielded bearings
+Tip F,PCB,T27,Bare tip board
+Tip F,PCB_M2_120,T08,"Flange, PCB and motor screws"
+Tip F,PCB_M2_210,T08,"Flange, PCB and motor screws"
+Tip F,PCB_M2_30,T08,"Flange, PCB and motor screws"
+Tip F,PCB_M2_300,T08,"Flange, PCB and motor screws"
+Tip F,PTFE_fairlead_0,T24,Rounded guide inserts
+Tip F,PTFE_fairlead_1,T24,Rounded guide inserts
+Tip F,PTFE_fairlead_2,T24,Rounded guide inserts
+Tip F,Planetary_0,T02,All-metal winch drive
+Tip F,Planetary_1,T02,All-metal winch drive
+Tip F,Planetary_2,T02,All-metal winch drive
+Tip F,Plate_lock_M2_0,T12,Plate locks
+Tip F,Plate_lock_M2_1,T12,Plate locks
+Tip F,Plate_lock_M2_2,T12,Plate locks
+Tip F,Pouch_inner_flap,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_inner_flap_bend,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_inner_flap_pod,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_inner_flap_tail,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_lip,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_lip_bend,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_lip_pod,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_lip_tail,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_outer_flap,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_outer_flap_bend,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_outer_flap_pod,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_outer_flap_tail,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_pass,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_pass_bend,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_pass_pod,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_pass_tail,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_weld_rail,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_weld_rail_bend,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_weld_rail_pod,T47,"Vine skin, seam and pouch"
+Tip F,Pouch_weld_rail_tail,T47,"Vine skin, seam and pouch"
+Tip F,RX_23p5_14p5,T26,RX shaped winding
+Tip F,RX_cuff,T28,Rigid prints
+Tip F,RX_shield,T28,Rigid prints
+Tip F,Reaction_braid,T50,Reaction sleeve and liner
+Tip F,Roller_M05_16T_0,T19,Roller spur gears
+Tip F,Roller_M05_16T_1,T19,Roller spur gears
+Tip F,Roller_core_0,T28,Rigid prints
+Tip F,Roller_core_1,T28,Rigid prints
+Tip F,Roller_shell_0,T28,Rigid prints
+Tip F,Roller_shell_1,T28,Rigid prints
+Tip F,Seam_cap,T47,"Vine skin, seam and pouch"
+Tip F,Seam_cap_bend,T47,"Vine skin, seam and pouch"
+Tip F,Seam_cap_pod,T47,"Vine skin, seam and pouch"
+Tip F,Seam_cap_tail,T47,"Vine skin, seam and pouch"
+Tip F,Seam_lap,T47,"Vine skin, seam and pouch"
+Tip F,Seam_lap_bend,T47,"Vine skin, seam and pouch"
+Tip F,Seam_lap_pod,T47,"Vine skin, seam and pouch"
+Tip F,Seam_lap_tail,T47,"Vine skin, seam and pouch"
+Tip F,Seam_pass_A,T47,"Vine skin, seam and pouch"
+Tip F,Seam_pass_A_bend,T47,"Vine skin, seam and pouch"
+Tip F,Seam_pass_A_pod,T47,"Vine skin, seam and pouch"
+Tip F,Seam_pass_A_tail,T47,"Vine skin, seam and pouch"
+Tip F,Seam_pass_B,T47,"Vine skin, seam and pouch"
+Tip F,Seam_pass_B_bend,T47,"Vine skin, seam and pouch"
+Tip F,Seam_pass_B_pod,T47,"Vine skin, seam and pouch"
+Tip F,Seam_pass_B_tail,T47,"Vine skin, seam and pouch"
+Tip F,Service_M2_30,T09,Service screws
+Tip F,Service_M2_43,T09,Service screws
+Tip F,Service_M2_63,T09,Service screws
+Tip F,Service_M2_86,T09,Service screws
+Tip F,Shaft0,T05,Roller axle blanks
+Tip F,Shaft1,T05,Roller axle blanks
+Tip F,Signal_bundle,T56,Signal bundle
+Tip F,Smalley_VSM_34_S02,T07,Single-turn external ring
+Tip F,Spine_jacket,T58,Spine jacket
+Tip F,Steering_can,T28,Rigid prints
+Tip F,TX_23p5_14p5,T25,TX shaped winding
+Tip F,TX_crown_R2,T28,Rigid prints
+Tip F,TX_lead_0,T42,"Joining, wiring and sealing"
+Tip F,TX_lead_0_bend,T42,"Joining, wiring and sealing"
+Tip F,TX_lead_0_pod,T42,"Joining, wiring and sealing"
+Tip F,TX_lead_0_tail,T42,"Joining, wiring and sealing"
+Tip F,TX_lead_1,T42,"Joining, wiring and sealing"
+Tip F,TX_lead_1_bend,T42,"Joining, wiring and sealing"
+Tip F,TX_lead_1_pod,T42,"Joining, wiring and sealing"
+Tip F,TX_lead_1_tail,T42,"Joining, wiring and sealing"
+Tip F,Tendon_0,T13,Tendon line
+Tip F,Tendon_1,T13,Tendon line
+Tip F,Tendon_2,T13,Tendon line
+Tip F,Terminal_space,T01,Retraction drive
+Tip F,Torque_core,T49,Flexible drive shaft
+Tip F,Torque_liner,T50,Reaction sleeve and liner
+Tip F,Winch_drum_0,T23,Winch drums
+Tip F,Winch_drum_1,T23,Winch drums
+Tip F,Winch_drum_2,T23,Winch drums

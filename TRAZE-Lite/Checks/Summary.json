@@ -1,0 +1,42 @@
+{
+  "Base": {
+    "closed": 187,
+    "extents_mm": [
+      403.0,
+      310.0,
+      300.9360893403
+    ],
+    "max_abs_volume_delta_mm3": 0.016828635612910148,
+    "largest_delta_body": "Relief_valve"
+  },
+  "Stowed": {
+    "closed": 355,
+    "extents_mm": [
+      403.0,
+      310.0,
+      300.9360893403
+    ],
+    "max_abs_volume_delta_mm3": 0.28102722998528407,
+    "largest_delta_body": "Bulkhead"
+  },
+  "Access": {
+    "closed": 333,
+    "extents_mm": [
+      403.0,
+      310.0,
+      289.0
+    ],
+    "max_abs_volume_delta_mm3": 0.28102722998528407,
+    "largest_delta_body": "Bulkhead"
+  },
+  "System": {
+    "closed": 367,
+    "extents_mm": [
+      879.1209056255,
+      310.0,
+      300.9360893403
+    ],
+    "max_abs_volume_delta_mm3": 0.2810272299839198,
+    "largest_delta_body": "Bulkhead"
+  }
+}

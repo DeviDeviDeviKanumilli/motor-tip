@@ -1,7 +1,0 @@
-Supplier-fit prototype · mm
-86/86 valid reimported STEP solids, including a terminal keep-out.
-3,655 static pairs screened with bounding-box elimination. Zero intersections above 0.00001 mm³ in generator.
-All standalone STEP files reopened as single valid solids.
-Cover lift relative to fixed drive checked at 0.5, 2, 4, 7, 10, 14, 17 mm with fasteners and crown removed. No overlaps.
-Swept Ø9 pinion to cover 0.570 mm.
-These tests use surrogate vendor envelopes. No wires, fabric motion, thermal, load, pressure or camera fit qualification.
