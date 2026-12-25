@@ -1,0 +1,10 @@
+Reference,Qty,Change,Specification,Disposition
+B04,12,Replace,ISO metric M5 × 0.8 nominal 20 mm under head and 10 mm nominal engagement,Blind taps specified by schedule. Material grade and joint design on hold
+B05,1,Replace,Integral chamber with inlet and outlet and perimeter groove,Metal concept. Requires pressure design review
+B06,1,Replace,One piece perimeter seal 1.5 mm free round section equivalent,Elastomer and tolerances TBD
+B07,1,Replace,Cover with five integral bosses,External rated connections unresolved
+B12,1,Change,Shaft seal allowance and carrier,Select rated dynamic seal and retention
+J01,4,Add,ISO metric M3 × 0.5 nominal 10 mm under head and 6 mm nominal engagement,Blind taps specified by schedule. Strength and retention open
+B17,0,Integrate,Outlet register now part of chamber,No separate nozzle
+B26,0,Integrate,Inlet boss now part of chamber,No separate through-wall nut
+T47,1,Study,Full-width wall with 15 mm seam and 8 mm pocket,One textile assembly. Geometry spaces are not ordered parts

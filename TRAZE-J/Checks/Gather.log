@@ -1,0 +1,30 @@
+wall True 10.178760198247799
+Pleated_wall True 13.232388257722137
+Lap_15mm True 2.671597913981494
+Pocket_8mm True 3.0087579313933084
+clashes []
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-J/Release/Gather_section.step(131187 ents)  Write  Done[0m
+reopened Gather_section 3
+clashes []
+hardware compared ['TX_crown_R2', 'Crown_M1p6_0', 'Crown_M1p6_1', 'Collar_lower', 'Collar_upper', 'Roller_shell_0', 'Roller_shell_1', 'TX_lead_0', 'TX_lead_1']
+TX_crown_R2 0.1699665289880952
+Roller_shell_0 0.14242314368263054
+Roller_shell_1 0.1424231268037899
+[32;1m
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******[0m
+[32;1m
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******[0m
+[32;1m******        Transferring Shape, ShapeType = 0                      ******[0m
+[32;1m** WorkSession : Sending all data[0m
+[32;1m Step File Name : TRAZE-J/Release/Crown_test.step(133015 ents)  Write  Done[0m
+reopened Crown_test 7
