@@ -10,3 +10,13 @@ __pycache__/
 /output/
 /TRAZE-*/Meshes/**/*.stl
 /TRAZE-J/Meshes/
+
+# Local design archives and generated intermediate geometry
+/TRAZE-Lite/
+/TRAZE-I/
+/Audit/Findings.csv
+/TRAZE-J/Checks/Turn.npz
+/TRAZE-J/Checks/Full.log
+/TRAZE-J/Checks/Envelope.log
+/TRAZE-J/Checks/Chamber.log
+/TRAZE-J/Checks/Crown_test.log

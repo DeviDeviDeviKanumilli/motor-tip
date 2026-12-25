@@ -36,7 +36,7 @@ if __name__=='__main__':
  Q=ply()
  for n,s in Q.items():print(n,BRepCheck_Analyzer(s).IsValid(),volume(s))
  verify(Q);save('Gather_section',Q)
- d=get('TRAZE-I/Release/Straight.step','TRAZE-I/Checks/Straight.json')
+ d=input_parts('Straight')
  mech={n:s for n,s in d.items() if not n.startswith(('Folded','Gather','Pouch','Seam','Inversion')) and bb(s)[0]<-3 and bb(s)[3]>-4.3}
  verify(Q,mech)
  print('hardware compared',list(mech))

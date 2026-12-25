@@ -58,4 +58,4 @@ The tip replaces the old gather disk with a pleated cross section that accounts 
 
 The [Rev J engineering notes](TRAZE-J/README.md) cover geometry checks, limits and rebuilds. The [interface schedule](TRAZE-J/Delta.csv) controls thread intent. The [check records](TRAZE-J/Checks) include import warnings. Closed solids establish geometry only.
 
-Open the release files directly for review. SolidCraft files are static imports. For design edits use [Rev J source](TRAZE-J/Source). Keep TRAZE-Lite, the three Rev I input files and Audit/Findings.csv in place for rebuilds. The original [Lite viewer](TRAZE-Lite/Review.html) shows the earlier assembly. Use Rev J for current work.
+Open the release files directly for review. SolidCraft files are static imports. For design edits use [Rev J source](TRAZE-J/Source). The [build inputs](TRAZE-J/Inputs) contain the station geometry, straight tip and original audit findings used to regenerate this revision. All current assemblies are in [Release](TRAZE-J/Release).

@@ -9,15 +9,15 @@ changes={
 'B07':'Partial. Removed gather disk. Full perimeter at 44 stations and three physical layers in the crown sample. Remaining dynamic transition, re-folding, self-contact and longitudinal strain require validation.',
 'B08':'Partial. Tested nominal 15 mm seam and 8 mm pocket at throat plus inflated turn envelope. Verify actual stack, assembly tolerances, wrinkles and continuity.',
 'B09':'Partial. Nominal hardware retained. Recheck after normal force, textile drag and wear are measured.',
-'C01':'Partly resolved. System_J and Stowed_J now include I hardware, J chamber and J fabric section. Root entry points and separate service view remain older.',
+'C01':'Partly resolved. System_J and Stowed_J now include I hardware, J chamber and J fabric section. The root handoff points to Rev J. A separate service view remains open.',
 'C02':'New part changes listed in Delta.csv. Full costing and release part list still open.',
 'C03':'Recalculate mass after material selection for the integrated chamber. Do not rely on default export densities.',
 'C05':'Stowed fit checked with new chamber and tip. Repeat removal, handles, restraint and environmental checks.',
-'C06':'J stored separately. Local sources still require a controlled project checkout.'
+'C06':'Rev J rebuild inputs are tracked under Inputs. Record tool versions and repeat the build for release.'
 }
 with open(p/'Pending.csv','w',encoding='utf-8-sig') as f:
  w=csv.writer(f);w.writerow(['ID','Category','Area','Original issue','Rev J disposition','Remaining acceptance evidence'])
- for r in csv.DictReader(open('Audit/Findings.csv',encoding='utf-8-sig')):
+ for r in csv.DictReader(open('TRAZE-J/Inputs/Findings.csv',encoding='utf-8-sig')):
   w.writerow([r['ID'],r['Priority'],r['System'],r['Finding'],changes.get(r['ID'],'Open from original audit.'),r['Closure']])
 for name,count in [('Chamber',21),('Crown_test',7),('Tip_J',172),('System_J',362),('Stowed_J',350)]:
  b=json.load(open(p/'Checks'/(name+'.json')))['bodies']

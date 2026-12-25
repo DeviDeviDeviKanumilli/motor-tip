@@ -1,0 +1,849 @@
+{
+ "bodies": [
+  {
+   "name": "Isolator_0",
+   "volume_mm3": 3141.592653589793,
+   "color": "#101114"
+  },
+  {
+   "name": "Isolator_1",
+   "volume_mm3": 3141.592653589793,
+   "color": "#101114"
+  },
+  {
+   "name": "Isolator_2",
+   "volume_mm3": 3141.5926535897934,
+   "color": "#101114"
+  },
+  {
+   "name": "Isolator_3",
+   "volume_mm3": 3141.5926535897934,
+   "color": "#101114"
+  },
+  {
+   "name": "Deck_screw_0",
+   "volume_mm3": 568.6282702997496,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Deck_screw_1",
+   "volume_mm3": 568.6282702997496,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Deck_screw_2",
+   "volume_mm3": 568.6282702997496,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Deck_screw_3",
+   "volume_mm3": 568.6282702997496,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Spindle",
+   "volume_mm3": 5478.9375878606,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Reel_core",
+   "volume_mm3": 48424.509162434995,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Wound_51mm_tail",
+   "volume_mm3": 315675.8692125067,
+   "color": "#DC6328"
+  },
+  {
+   "name": "Blind_bushing",
+   "volume_mm3": 1196.255650633948,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Coupling",
+   "volume_mm3": 2412.7431579570143,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Thrust_washer",
+   "volume_mm3": 202.9390314402711,
+   "color": "#101114"
+  },
+  {
+   "name": "Motor_output",
+   "volume_mm3": 804.2477193189873,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Gearhead",
+   "volume_mm3": 20357.520395261865,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Payout_motor_12V",
+   "volume_mm3": 34500.97052172311,
+   "color": "#101114"
+  },
+  {
+   "name": "Encoder_cap",
+   "volume_mm3": 7068.583470577036,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Motor_saddle",
+   "volume_mm3": 111726.90811509122,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Flat_payout",
+   "volume_mm3": 881.2799999999986,
+   "color": "#DC6328"
+  },
+  {
+   "name": "Fold_transition",
+   "volume_mm3": 2885.194399999995,
+   "color": "#DC6328"
+  },
+  {
+   "name": "Fold_exit",
+   "volume_mm3": 1196.6049599999988,
+   "color": "#DC6328"
+  },
+  {
+   "name": "Seal_band",
+   "volume_mm3": 377.3681095492143,
+   "color": "#101114"
+  },
+  {
+   "name": "Vine_stub",
+   "volume_mm3": 710.3140989766725,
+   "color": "#58616A"
+  },
+  {
+   "name": "Hose_clamp",
+   "volume_mm3": 1580.4331622598193,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Clamp_drive",
+   "volume_mm3": 506.39557045553113,
+   "color": "#101114"
+  },
+  {
+   "name": "Isolation_pad",
+   "volume_mm3": 23571.23889803857,
+   "color": "#101114"
+  },
+  {
+   "name": "Pump_fixing_0",
+   "volume_mm3": 63.70521582949361,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Pump_fixing_1",
+   "volume_mm3": 63.70521582949361,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Pump_fixing_2",
+   "volume_mm3": 63.70521582949361,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Pump_fixing_3",
+   "volume_mm3": 63.70521582949361,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Pump_foot",
+   "volume_mm3": 13590.223005264337,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Diaphragm_motor",
+   "volume_mm3": 19792.0337176157,
+   "color": "#101114"
+  },
+  {
+   "name": "Head_housing",
+   "volume_mm3": 34736.62640355316,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Valve_plate",
+   "volume_mm3": 10216.654824574458,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Pump_port_0",
+   "volume_mm3": 115.92476891746597,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Pump_port_1",
+   "volume_mm3": 115.92476891746597,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Head_fastener_0",
+   "volume_mm3": 27.708847204661947,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Head_fastener_1",
+   "volume_mm3": 27.708847204661947,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Head_fastener_2",
+   "volume_mm3": 27.70884720466192,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Head_fastener_3",
+   "volume_mm3": 27.70884720466192,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Intake_stem",
+   "volume_mm3": 214.41369860750808,
+   "color": "#101114"
+  },
+  {
+   "name": "Inlet_filter",
+   "volume_mm3": 3177.7209691060757,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Filter_cap",
+   "volume_mm3": 508.93800988154646,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Delivery_hose",
+   "volume_mm3": 1605.5275249287342,
+   "color": "#309AB1"
+  },
+  {
+   "name": "Nonreturn_valve",
+   "volume_mm3": 2099.369290761428,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Relief_valve",
+   "volume_mm3": 5824.438432674089,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Relief_bonnet",
+   "volume_mm3": 2010.6192982974671,
+   "color": "#CB5339"
+  },
+  {
+   "name": "Relief_rib_0",
+   "volume_mm3": 131.94689145077433,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Relief_rib_1",
+   "volume_mm3": 131.94689145077433,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Relief_rib_2",
+   "volume_mm3": 131.94689145077433,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Digital_sensor",
+   "volume_mm3": 7556.389342116996,
+   "color": "#101114"
+  },
+  {
+   "name": "Sensor_connector",
+   "volume_mm3": 839.9999999999999,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Vent_block",
+   "volume_mm3": 10629.53099505938,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Vent_coil_12V",
+   "volume_mm3": 10404.954868689396,
+   "color": "#101114"
+  },
+  {
+   "name": "Coil_nut",
+   "volume_mm3": 452.38934211693027,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Vent_plug",
+   "volume_mm3": 1679.9999999999998,
+   "color": "#CB5339"
+  },
+  {
+   "name": "Exhaust_silencer",
+   "volume_mm3": 2205.3980428200834,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Pressure_gauge",
+   "volume_mm3": 9896.01685880785,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_face",
+   "volume_mm3": 530.929158456675,
+   "color": "#D8D8D4"
+  },
+  {
+   "name": "Dial_mark_0",
+   "volume_mm3": 0.332616122198813,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_1",
+   "volume_mm3": 0.332616122198813,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_2",
+   "volume_mm3": 0.3326161221988132,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_3",
+   "volume_mm3": 0.3326161221988131,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_4",
+   "volume_mm3": 0.3326161221988132,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_5",
+   "volume_mm3": 0.3326161221988132,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_6",
+   "volume_mm3": 0.3326161221988132,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_7",
+   "volume_mm3": 0.3326161221988131,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_8",
+   "volume_mm3": 0.3326161221988131,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_9",
+   "volume_mm3": 0.332616122198813,
+   "color": "#101114"
+  },
+  {
+   "name": "Dial_mark_10",
+   "volume_mm3": 0.3326161221988131,
+   "color": "#101114"
+  },
+  {
+   "name": "Pointer",
+   "volume_mm3": 5.939999999993823,
+   "color": "#CB5339"
+  },
+  {
+   "name": "Cable_gland",
+   "volume_mm3": 2937.389131106521,
+   "color": "#101114"
+  },
+  {
+   "name": "Gland_cap",
+   "volume_mm3": 339.29200658770503,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Sealed_feedthrough",
+   "volume_mm3": 1385.4423602330987,
+   "color": "#101114"
+  },
+  {
+   "name": "Liquid_bracket",
+   "volume_mm3": 49591.327412287275,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Liquid_motor",
+   "volume_mm3": 34500.97052172311,
+   "color": "#101114"
+  },
+  {
+   "name": "Liquid_terminal",
+   "volume_mm3": 1524.838098112191,
+   "color": "#101114"
+  },
+  {
+   "name": "Pump_backplate",
+   "volume_mm3": 16031.547311268718,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Rotor",
+   "volume_mm3": 2799.159054348506,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Peristaltic_roller_0",
+   "volume_mm3": 863.9379797371932,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Peristaltic_roller_1",
+   "volume_mm3": 863.9379797371932,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Peristaltic_roller_2",
+   "volume_mm3": 863.9379797371932,
+   "color": "#EDA449"
+  },
+  {
+   "name": "Liquid_race",
+   "volume_mm3": 2883.982055995514,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Liquid_loop",
+   "volume_mm3": 2004.8920750147822,
+   "color": "#309AB1"
+  },
+  {
+   "name": "Clear_cover",
+   "volume_mm3": 4580.442088933919,
+   "color": "#8EB7BF"
+  },
+  {
+   "name": "Electronics_envelope",
+   "volume_mm3": 235446.79608564125,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Panel",
+   "volume_mm3": 23984.900860424234,
+   "color": "#191B1F"
+  },
+  {
+   "name": "Power_entry",
+   "volume_mm3": 1005.3096491487561,
+   "color": "#101114"
+  },
+  {
+   "name": "Transducer_lead",
+   "volume_mm3": 1958.4823816355126,
+   "color": "#309AB1"
+  },
+  {
+   "name": "Vent_lead",
+   "volume_mm3": 2486.2508455959173,
+   "color": "#101114"
+  },
+  {
+   "name": "Motor_encoder_loom",
+   "volume_mm3": 1678.804794814412,
+   "color": "#101114"
+  },
+  {
+   "name": "Pump_power",
+   "volume_mm3": 5164.389016502752,
+   "color": "#101114"
+  },
+  {
+   "name": "Liquid_drive",
+   "volume_mm3": 2318.3115788251757,
+   "color": "#101114"
+  },
+  {
+   "name": "Panel_gland_0",
+   "volume_mm3": 220.25706094318537,
+   "color": "#101114"
+  },
+  {
+   "name": "Panel_gland_1",
+   "volume_mm3": 182.0867102020685,
+   "color": "#101114"
+  },
+  {
+   "name": "Panel_gland_2",
+   "volume_mm3": 204.20352248334092,
+   "color": "#101114"
+  },
+  {
+   "name": "Panel_inlet_0",
+   "volume_mm3": 77.84866595595679,
+   "color": "#101114"
+  },
+  {
+   "name": "Panel_inlet_1",
+   "volume_mm3": 75.39822368615667,
+   "color": "#101114"
+  },
+  {
+   "name": "Monocoque",
+   "volume_mm3": 2953485.223729176,
+   "color": "#191B1D"
+  },
+  {
+   "name": "DC_extension",
+   "volume_mm3": 3257.2032632419687,
+   "color": "#101114"
+  },
+  {
+   "name": "Guide_fix_0",
+   "volume_mm3": 235.24245790080283,
+   "color": "#101114"
+  },
+  {
+   "name": "Guide_fix_1",
+   "volume_mm3": 235.24245790080278,
+   "color": "#101114"
+  },
+  {
+   "name": "Guide_fix_2",
+   "volume_mm3": 235.24245790080278,
+   "color": "#101114"
+  },
+  {
+   "name": "Guide_fix_3",
+   "volume_mm3": 235.24245790080278,
+   "color": "#101114"
+  },
+  {
+   "name": "Guide_fix_4",
+   "volume_mm3": 235.242457900803,
+   "color": "#101114"
+  },
+  {
+   "name": "Guide_fix_5",
+   "volume_mm3": 235.242457900803,
+   "color": "#101114"
+  },
+  {
+   "name": "Outlet_flange",
+   "volume_mm3": 41884.21591248517,
+   "color": "#53585D"
+  },
+  {
+   "name": "Service_jack",
+   "volume_mm3": 2962.521872335175,
+   "color": "#AABBC3"
+  },
+  {
+   "name": "Status_lens",
+   "volume_mm3": 1831.5485170428503,
+   "color": "#E8E8E5"
+  },
+  {
+   "name": "Blank_A",
+   "volume_mm3": 1369.7343969651506,
+   "color": "#101114"
+  },
+  {
+   "name": "Blank_B",
+   "volume_mm3": 1369.7343969651506,
+   "color": "#101114"
+  },
+  {
+   "name": "Console_lead",
+   "volume_mm3": 2270.843239391539,
+   "color": "#101114"
+  },
+  {
+   "name": "Pack_tray",
+   "volume_mm3": 31998.44239037762,
+   "color": "#101114"
+  },
+  {
+   "name": "Battery_12V_space",
+   "volume_mm3": 317619.1325000747,
+   "color": "#101114"
+  },
+  {
+   "name": "Pack_strap_158",
+   "volume_mm3": 4632.0,
+   "color": "#FF591B"
+  },
+  {
+   "name": "Pack_strap_88",
+   "volume_mm3": 4632.0,
+   "color": "#FF591B"
+  },
+  {
+   "name": "Pack_socket",
+   "volume_mm3": 2772.0,
+   "color": "#101114"
+  },
+  {
+   "name": "Pack_lead",
+   "volume_mm3": 3212.4241185267583,
+   "color": "#CB5339"
+  },
+  {
+   "name": "Cover_fastener_0",
+   "volume_mm3": 942.6662916361456,
+   "color": "#34373D"
+  },
+  {
+   "name": "Cover_fastener_1",
+   "volume_mm3": 942.6662916361457,
+   "color": "#34373D"
+  },
+  {
+   "name": "Cover_fastener_2",
+   "volume_mm3": 942.6662916361454,
+   "color": "#34373D"
+  },
+  {
+   "name": "Cover_fastener_3",
+   "volume_mm3": 942.6662916361456,
+   "color": "#34373D"
+  },
+  {
+   "name": "Cover_fastener_4",
+   "volume_mm3": 942.6662916361456,
+   "color": "#34373D"
+  },
+  {
+   "name": "Cover_fastener_5",
+   "volume_mm3": 942.6662916361457,
+   "color": "#34373D"
+  },
+  {
+   "name": "Inlet_grille",
+   "volume_mm3": 9934.039228748152,
+   "color": "#282A2D"
+  },
+  {
+   "name": "Grid_head_0",
+   "volume_mm3": 12.566370614359178,
+   "color": "#101114"
+  },
+  {
+   "name": "Grid_head_1",
+   "volume_mm3": 12.566370614359172,
+   "color": "#101114"
+  },
+  {
+   "name": "Grid_head_2",
+   "volume_mm3": 12.566370614359174,
+   "color": "#101114"
+  },
+  {
+   "name": "Grid_head_3",
+   "volume_mm3": 12.56637061435917,
+   "color": "#101114"
+  },
+  {
+   "name": "Control_plate",
+   "volume_mm3": 24991.619449019312,
+   "color": "#303337"
+  },
+  {
+   "name": "Demand_knob",
+   "volume_mm3": 5026.54824574367,
+   "color": "#101114"
+  },
+  {
+   "name": "Mode_stick",
+   "volume_mm3": 7241.371066524485,
+   "color": "#101114"
+  },
+  {
+   "name": "Stop_plate",
+   "volume_mm3": 9421.619449019287,
+   "color": "#101114"
+  },
+  {
+   "name": "Stop_base",
+   "volume_mm3": 6927.211801165497,
+   "color": "#FFBA19"
+  },
+  {
+   "name": "Stop_button",
+   "volume_mm3": 14960.26421639464,
+   "color": "#D72A23"
+  },
+  {
+   "name": "Display_frame",
+   "volume_mm3": 76575.23889807,
+   "color": "#101113"
+  },
+  {
+   "name": "Screen",
+   "volume_mm3": 13653.184067409333,
+   "color": "#0A1015"
+  },
+  {
+   "name": "Display_stand",
+   "volume_mm3": 141052.6415544097,
+   "color": "#101114"
+  },
+  {
+   "name": "Cover_reveal",
+   "volume_mm3": 16001.62842102105,
+   "color": "#101114"
+  },
+  {
+   "name": "Lift_off_cover",
+   "volume_mm3": 598313.9660955888,
+   "color": "#24272A"
+  },
+  {
+   "name": "Badge",
+   "volume_mm3": 2246.3999999999432,
+   "color": "#191B1D"
+  },
+  {
+   "name": "Badge_T",
+   "volume_mm3": 33.39181393921268,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Badge_R",
+   "volume_mm3": 62.272851008752944,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Badge_A",
+   "volume_mm3": 46.49092993106409,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Badge_Z",
+   "volume_mm3": 50.09648303459375,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Badge_E",
+   "volume_mm3": 56.915751918950406,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Series_0",
+   "volume_mm3": 3.5840000000002865,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Series_1",
+   "volume_mm3": 2.184000000000176,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Series_2",
+   "volume_mm3": 3.5840000000002865,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Series_3",
+   "volume_mm3": 6.104000000000486,
+   "color": "#CBD0D3"
+  },
+  {
+   "name": "Rack_screw_0",
+   "volume_mm3": 285.5079403582386,
+   "color": "#34373D"
+  },
+  {
+   "name": "Rack_screw_1",
+   "volume_mm3": 285.50794035823884,
+   "color": "#34373D"
+  },
+  {
+   "name": "Storage_rack",
+   "volume_mm3": 77974.93654992664,
+   "color": "#34373D"
+  },
+  {
+   "name": "Run_Motor_lead_0",
+   "volume_mm3": 71.2555797830335,
+   "color": "#EC563C"
+  },
+  {
+   "name": "Run_Motor_lead_1",
+   "volume_mm3": 71.25557978303354,
+   "color": "#EC563C"
+  },
+  {
+   "name": "Run_Inversion_skin_tail",
+   "volume_mm3": 2442.9024474313483,
+   "color": "#525B63"
+  },
+  {
+   "name": "Run_TX_lead_0_tail",
+   "volume_mm3": 70.13919758404548,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "Run_TX_lead_1_tail",
+   "volume_mm3": 70.13919758404548,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "Run_Folded_tube_tail",
+   "volume_mm3": 2442.9024474313374,
+   "color": "#DB602B"
+  },
+  {
+   "name": "Run_Seam_pass_A_tail",
+   "volume_mm3": 251.99999999999943,
+   "color": "#952E20"
+  },
+  {
+   "name": "Run_Seam_pass_B_tail",
+   "volume_mm3": 252.00000000000108,
+   "color": "#952E20"
+  },
+  {
+   "name": "Run_Pouch_pass_tail",
+   "volume_mm3": 561.6000000000022,
+   "color": "#525B63"
+  },
+  {
+   "name": "Run_Seam_lap_tail",
+   "volume_mm3": 144.88888888896355,
+   "color": "#9B3320"
+  },
+  {
+   "name": "Run_Seam_cap_tail",
+   "volume_mm3": 145.51111110678553,
+   "color": "#525B63"
+  },
+  {
+   "name": "Run_Pouch_inner_flap_tail",
+   "volume_mm3": 169.0370370372737,
+   "color": "#525B63"
+  },
+  {
+   "name": "Run_Pouch_outer_flap_tail",
+   "volume_mm3": 170.0740740739905,
+   "color": "#525B63"
+  },
+  {
+   "name": "Run_Pouch_weld_rail_tail",
+   "volume_mm3": 24.14814814801689,
+   "color": "#525B63"
+  },
+  {
+   "name": "Run_Pouch_lip_tail",
+   "volume_mm3": 24.444444444600567,
+   "color": "#525B63"
+  }
+ ]
+}

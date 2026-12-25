@@ -13,7 +13,7 @@ def sweep(extra=0,skip=0):
  assert BRepCheck_Analyzer(v).IsValid()
  return v
 def hardware():
- d=get('TRAZE-I/Release/Straight.step','TRAZE-I/Checks/Straight.json')
+ d=input_parts('Straight')
  return {n:s for n,s in d.items() if not n.startswith(('Folded','Gather','Pouch','Seam','Inversion')) and bb(s)[0]<1 and bb(s)[3]>-32}
 if __name__=='__main__':
  parts=hardware()

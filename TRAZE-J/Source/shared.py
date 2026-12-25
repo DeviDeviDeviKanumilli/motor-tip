@@ -3,13 +3,16 @@ import kernel
 from itertools import combinations,product
 root=Path('TRAZE-J')
 kernel.dest=dest=root/'Release'
-lite=Path('TRAZE-Lite')
+inputs=root/'Inputs'
 source=root/'Source'
 pal={}
 def palette(f):
  for r in json.load(open(f)):
   for n in r['params']['bodies']:pal[n]=r['params']['color']
-palette('TRAZE-I/Source/colors.json')
+def input_parts(name):
+ metadata=inputs/(name+'.json')
+ pal.update({r['name']:r['color'] for r in json.load(open(metadata))['bodies']})
+ return get(inputs/(name+'.step'),metadata)
 def get(path,metadata):
  rows=json.load(open(metadata))['bodies']
  d=dict(zip([b['name'] for b in rows],read(path),strict=True))

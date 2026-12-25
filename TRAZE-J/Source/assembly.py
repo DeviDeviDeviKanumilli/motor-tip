@@ -16,15 +16,13 @@ def change(tip):
  # Pleat section already verified against hardware, new interfaces are planar butt joints.
  return P|plies|new
 if __name__=='__main__':
- from chamber import P,drop
- T=get('TRAZE-I/Release/Straight.step','TRAZE-I/Checks/Straight.json')
+ from chamber import P
+ T=input_parts('Straight')
  J=change(T)
  save('Tip_J',J)
  for mode in ['System','Stowed']:
-  base=get(lite/'CAD'/(mode+'.step'),lite/'Checks'/(mode+'.json'))
-  palette(lite/'Source'/(mode+'.json'));palette(source/'Chamber.json')
-  for n in drop:del base[n]
-  for n in T:del base[n]
+  base=input_parts(mode)
+  palette(source/'Chamber.json')
   Q={k:shift(s,*((562,0,83) if mode=='System' else (0,85,168))) for k,s in J.items()}
   verify(P,base);verify(Q,base|P)
   save(mode+'_J',base|P|Q)

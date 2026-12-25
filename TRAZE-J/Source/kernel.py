@@ -1,6 +1,6 @@
 from pathlib import Path
 import math,json,csv
-D=Path('TRAZE-Lite');dest=D/'CAD';src=D/'Source'
+dest=Path('TRAZE-J/Release')
 from OCP.STEPControl import STEPControl_Reader
 from OCP.TopAbs import TopAbs_SOLID
 from OCP.TopExp import TopExp_Explorer

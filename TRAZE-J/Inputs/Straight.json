@@ -1,0 +1,844 @@
+{
+ "bodies": [
+  {
+   "name": "GMP16_motor",
+   "volume_mm3": 5026.548245743674,
+   "color": "#71889B"
+  },
+  {
+   "name": "Face_M2_0",
+   "volume_mm3": 30.14515230752083,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Face_M2_1",
+   "volume_mm3": 30.14515230752082,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "GMP16_64_planetary",
+   "volume_mm3": 3803.25015824673,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Keyed_motor_plate",
+   "volume_mm3": 395.9219718779172,
+   "color": "#245863"
+  },
+  {
+   "name": "GMP16_D_output",
+   "volume_mm3": 31.20897895963943,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Terminal_space",
+   "volume_mm3": 144.2559999998968,
+   "color": "#242F39"
+  },
+  {
+   "name": "Service_M2_86",
+   "volume_mm3": 39.876235552015245,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Service_M2_63",
+   "volume_mm3": 39.87623555201537,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Motor_lead_0",
+   "volume_mm3": 8.475153041405516,
+   "color": "#EC563C"
+  },
+  {
+   "name": "Motor_lead_1",
+   "volume_mm3": 8.475153041405525,
+   "color": "#EC563C"
+  },
+  {
+   "name": "Motor_cradle_0",
+   "volume_mm3": 11006.661441177741,
+   "color": "#13767A"
+  },
+  {
+   "name": "Motor_cradle_1",
+   "volume_mm3": 10954.737186419963,
+   "color": "#13767A"
+  },
+  {
+   "name": "Motor_socket",
+   "volume_mm3": 170.48147435897937,
+   "color": "#E8A857"
+  },
+  {
+   "name": "Cable_swage",
+   "volume_mm3": 10.210176124166816,
+   "color": "#E8A857"
+  },
+  {
+   "name": "Guard_motor",
+   "volume_mm3": 387.16432887786726,
+   "color": "#233746"
+  },
+  {
+   "name": "Inversion_skin_pod",
+   "volume_mm3": 770.5321469606708,
+   "color": "#DB602B"
+  },
+  {
+   "name": "TX_lead_0_pod",
+   "volume_mm3": 21.913789811380234,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "TX_lead_1_pod",
+   "volume_mm3": 21.913789811424053,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "Folded_tube_pod",
+   "volume_mm3": 770.5321469606313,
+   "color": "#DB602B"
+  },
+  {
+   "name": "Seam_pass_A_pod",
+   "volume_mm3": 79.48499999999984,
+   "color": "#952E20"
+  },
+  {
+   "name": "Seam_pass_B_pod",
+   "volume_mm3": 79.48500000000033,
+   "color": "#952E20"
+  },
+  {
+   "name": "Pouch_pass_pod",
+   "volume_mm3": 177.13800000000043,
+   "color": "#33B6AA"
+  },
+  {
+   "name": "Seam_lap_pod",
+   "volume_mm3": 45.70037037040863,
+   "color": "#9B3320"
+  },
+  {
+   "name": "Seam_cap_pod",
+   "volume_mm3": 45.896629629643876,
+   "color": "#C33F20"
+  },
+  {
+   "name": "Pouch_inner_flap_pod",
+   "volume_mm3": 53.317098765442786,
+   "color": "#11797C"
+  },
+  {
+   "name": "Pouch_outer_flap_pod",
+   "volume_mm3": 53.644197530868425,
+   "color": "#00ADAC"
+  },
+  {
+   "name": "Pouch_weld_rail_pod",
+   "volume_mm3": 7.616728395057574,
+   "color": "#075459"
+  },
+  {
+   "name": "Pouch_lip_pod",
+   "volume_mm3": 7.710185185191224,
+   "color": "#79E3CF"
+  },
+  {
+   "name": "Inversion_skin_tail",
+   "volume_mm3": 162.86016316209665,
+   "color": "#DB602B"
+  },
+  {
+   "name": "TX_lead_0_tail",
+   "volume_mm3": 4.67594650560304,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "TX_lead_1_tail",
+   "volume_mm3": 4.675946505603039,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "Folded_tube_tail",
+   "volume_mm3": 162.86016316208864,
+   "color": "#DB602B"
+  },
+  {
+   "name": "Seam_pass_A_tail",
+   "volume_mm3": 16.79999999999996,
+   "color": "#952E20"
+  },
+  {
+   "name": "Seam_pass_B_tail",
+   "volume_mm3": 16.800000000000068,
+   "color": "#952E20"
+  },
+  {
+   "name": "Pouch_pass_tail",
+   "volume_mm3": 37.44000000000009,
+   "color": "#33B6AA"
+  },
+  {
+   "name": "Seam_lap_tail",
+   "volume_mm3": 9.659259259261557,
+   "color": "#9B3320"
+  },
+  {
+   "name": "Seam_cap_tail",
+   "volume_mm3": 9.700740740741212,
+   "color": "#C33F20"
+  },
+  {
+   "name": "Pouch_inner_flap_tail",
+   "volume_mm3": 11.269135802469407,
+   "color": "#11797C"
+  },
+  {
+   "name": "Pouch_outer_flap_tail",
+   "volume_mm3": 11.338271604938349,
+   "color": "#00ADAC"
+  },
+  {
+   "name": "Pouch_weld_rail_tail",
+   "volume_mm3": 1.609876543210892,
+   "color": "#075459"
+  },
+  {
+   "name": "Pouch_lip_tail",
+   "volume_mm3": 1.629629629629964,
+   "color": "#79E3CF"
+  },
+  {
+   "name": "Inversion_skin_bend",
+   "volume_mm3": 325.7203263241906,
+   "color": "#DB602B"
+  },
+  {
+   "name": "TX_lead_0_bend",
+   "volume_mm3": 9.174954221282567,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "TX_lead_1_bend",
+   "volume_mm3": 9.174954221314396,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "Folded_tube_bend",
+   "volume_mm3": 325.7203263241768,
+   "color": "#DB602B"
+  },
+  {
+   "name": "Seam_pass_A_bend",
+   "volume_mm3": 33.59999999999992,
+   "color": "#952E20"
+  },
+  {
+   "name": "Seam_pass_B_bend",
+   "volume_mm3": 33.600000000000136,
+   "color": "#952E20"
+  },
+  {
+   "name": "Pouch_pass_bend",
+   "volume_mm3": 74.88000000000018,
+   "color": "#33B6AA"
+  },
+  {
+   "name": "Seam_lap_bend",
+   "volume_mm3": 19.31851851854807,
+   "color": "#9B3320"
+  },
+  {
+   "name": "Seam_cap_bend",
+   "volume_mm3": 19.40148148149526,
+   "color": "#C33F20"
+  },
+  {
+   "name": "Pouch_inner_flap_bend",
+   "volume_mm3": 22.53827160493596,
+   "color": "#11797C"
+  },
+  {
+   "name": "Pouch_outer_flap_bend",
+   "volume_mm3": 22.676543209877966,
+   "color": "#00ADAC"
+  },
+  {
+   "name": "Pouch_weld_rail_bend",
+   "volume_mm3": 3.2197530864248884,
+   "color": "#075459"
+  },
+  {
+   "name": "Pouch_lip_bend",
+   "volume_mm3": 3.259259259259909,
+   "color": "#79E3CF"
+  },
+  {
+   "name": "Torque_core",
+   "volume_mm3": 157.07963267948963,
+   "color": "#E8A857"
+  },
+  {
+   "name": "Torque_liner",
+   "volume_mm3": 343.8159000088671,
+   "color": "#ADBCC3"
+  },
+  {
+   "name": "Reaction_braid",
+   "volume_mm3": 1086.991058142068,
+   "color": "#374553"
+  },
+  {
+   "name": "Flex_spine",
+   "volume_mm3": 150.79644737230993,
+   "color": "#338888"
+  },
+  {
+   "name": "Spine_jacket",
+   "volume_mm3": 670.2902085699185,
+   "color": "#608896"
+  },
+  {
+   "name": "Guide_A",
+   "volume_mm3": 29.102377986985648,
+   "color": "#F58440"
+  },
+  {
+   "name": "Guide_B",
+   "volume_mm3": 29.102377986985648,
+   "color": "#F58440"
+  },
+  {
+   "name": "TX_23p5_14p5",
+   "volume_mm3": 370.806320234229,
+   "color": "#DDA150"
+  },
+  {
+   "name": "RX_23p5_14p5",
+   "volume_mm3": 381.2909610351676,
+   "color": "#DDA150"
+  },
+  {
+   "name": "TX_crown_R2",
+   "volume_mm3": 1013.935248237204,
+   "color": "#245863"
+  },
+  {
+   "name": "Crown_M1p6_0",
+   "volume_mm3": 6.031857894892404,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Crown_M1p6_1",
+   "volume_mm3": 6.031857894892404,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "RX_shield",
+   "volume_mm3": 237.36240386727337,
+   "color": "#245863"
+  },
+  {
+   "name": "Index_-1",
+   "volume_mm3": 3.031008592183433,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Index_1",
+   "volume_mm3": 3.0310085921834364,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Idler_journal",
+   "volume_mm3": 24.205971395909327,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Idler_bronze_bush",
+   "volume_mm3": 3.9563450733442322,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Bearing_bridge",
+   "volume_mm3": 220.4336696978874,
+   "color": "#245863"
+  },
+  {
+   "name": "Idler_M05_16T",
+   "volume_mm3": 42.489095151760424,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Shaft0",
+   "volume_mm3": 54.72401685559392,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Roller_core_0",
+   "volume_mm3": 68.6830693891069,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Installed_silicone_0",
+   "volume_mm3": 336.5253471916849,
+   "color": "#242F39"
+  },
+  {
+   "name": "Nip_MR52_00",
+   "volume_mm3": 41.23340357836602,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Nip_MR52_01",
+   "volume_mm3": 41.23340357836602,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Roller_M05_16T_0",
+   "volume_mm3": 46.850424180421506,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Shaft1",
+   "volume_mm3": 54.72401685559392,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Roller_core_1",
+   "volume_mm3": 68.6830693891069,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Installed_silicone_1",
+   "volume_mm3": 336.5253471916849,
+   "color": "#242F39"
+  },
+  {
+   "name": "Nip_MR52_10",
+   "volume_mm3": 41.23340357836602,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Nip_MR52_11",
+   "volume_mm3": 41.23340357836602,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Roller_M05_16T_1",
+   "volume_mm3": 46.85042418042808,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Smalley_VSM_34_S02",
+   "volume_mm3": 156.59578844795104,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Lock_MR52_0",
+   "volume_mm3": 41.233403578357404,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Dowel_0",
+   "volume_mm3": 31.415926535898056,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Lock_MR52_1",
+   "volume_mm3": 41.233403578275784,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Dowel_1",
+   "volume_mm3": 31.415926535898056,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Lock_MR52_2",
+   "volume_mm3": 41.233403578194164,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Dowel_2",
+   "volume_mm3": 31.41592653588918,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Lock_MR52_3",
+   "volume_mm3": 41.23340357827578,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Dowel_3",
+   "volume_mm3": 31.415926535889177,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Collar_lower",
+   "volume_mm3": 4705.462079961034,
+   "color": "#E1E5E2"
+  },
+  {
+   "name": "Collar_upper",
+   "volume_mm3": 4606.76107996101,
+   "color": "#E1E5E2"
+  },
+  {
+   "name": "Flange_M2_30",
+   "volume_mm3": 30.145152307520867,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Flange_M2_120",
+   "volume_mm3": 30.145152307520874,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Flange_M2_210",
+   "volume_mm3": 30.145152307520874,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Flange_M2_300",
+   "volume_mm3": 30.14515230752088,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "PCB_M2_30",
+   "volume_mm3": 30.14515230752088,
+   "color": "#146D5A"
+  },
+  {
+   "name": "PCB_M2_120",
+   "volume_mm3": 30.14515230752088,
+   "color": "#146D5A"
+  },
+  {
+   "name": "PCB_M2_210",
+   "volume_mm3": 30.14515230752088,
+   "color": "#146D5A"
+  },
+  {
+   "name": "PCB_M2_300",
+   "volume_mm3": 30.14515230752088,
+   "color": "#146D5A"
+  },
+  {
+   "name": "PCB",
+   "volume_mm3": 738.7769284181757,
+   "color": "#146D5A"
+  },
+  {
+   "name": "Cross_spindle_16T",
+   "volume_mm3": 190.48459904510233,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Cross_MR63ZZ_0",
+   "volume_mm3": 53.01437602932777,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Cross_MR63ZZ_1",
+   "volume_mm3": 53.01437602932774,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Service_M2_43",
+   "volume_mm3": 39.87623555201525,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Service_M2_30",
+   "volume_mm3": 39.876235552015224,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Bevel_input_21T",
+   "volume_mm3": 87.18373455565866,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Bevel_output_18T",
+   "volume_mm3": 67.24381901534936,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Gather_transition",
+   "volume_mm3": 10.294496470989165,
+   "color": "#DB602B"
+  },
+  {
+   "name": "Roller_shell_0",
+   "volume_mm3": 7493.233921812094,
+   "color": "#13767A"
+  },
+  {
+   "name": "Roller_shell_1",
+   "volume_mm3": 7320.596854788806,
+   "color": "#13767A"
+  },
+  {
+   "name": "RX_cuff",
+   "volume_mm3": 2648.352430907121,
+   "color": "#DFE6E5"
+  },
+  {
+   "name": "Input_carrier",
+   "volume_mm3": 887.5729762694016,
+   "color": "#13767A"
+  },
+  {
+   "name": "Input_MR63_0",
+   "volume_mm3": 53.01437602932779,
+   "color": "#ADBCC3"
+  },
+  {
+   "name": "Input_MR63_1",
+   "volume_mm3": 53.01437602932779,
+   "color": "#ADBCC3"
+  },
+  {
+   "name": "Bevel_journal",
+   "volume_mm3": 81.49639758455643,
+   "color": "#E8A857"
+  },
+  {
+   "name": "Inversion_skin",
+   "volume_mm3": 519.2198774338962,
+   "color": "#DB602B"
+  },
+  {
+   "name": "TX_lead_0",
+   "volume_mm3": 15.326650560035162,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "TX_lead_1",
+   "volume_mm3": 15.326044472787324,
+   "color": "#49C4EF"
+  },
+  {
+   "name": "Folded_tube",
+   "volume_mm3": 450.9190769228575,
+   "color": "#DB602B"
+  },
+  {
+   "name": "Seam_pass_A",
+   "volume_mm3": 46.514999999999986,
+   "color": "#952E20"
+  },
+  {
+   "name": "Seam_pass_B",
+   "volume_mm3": 46.51500000000004,
+   "color": "#952E20"
+  },
+  {
+   "name": "Pouch_pass",
+   "volume_mm3": 103.66199999999999,
+   "color": "#33B6AA"
+  },
+  {
+   "name": "Seam_lap",
+   "volume_mm3": 30.890818033469174,
+   "color": "#9B3320"
+  },
+  {
+   "name": "Seam_cap",
+   "volume_mm3": 31.090136200805578,
+   "color": "#C33F20"
+  },
+  {
+   "name": "Pouch_inner_flap",
+   "volume_mm3": 36.039287705690505,
+   "color": "#11797C"
+  },
+  {
+   "name": "Pouch_outer_flap",
+   "volume_mm3": 36.3714846511226,
+   "color": "#00ADAC"
+  },
+  {
+   "name": "Pouch_weld_rail",
+   "volume_mm3": 5.148469672239302,
+   "color": "#075459"
+  },
+  {
+   "name": "Pouch_lip",
+   "volume_mm3": 5.243383085218177,
+   "color": "#79E3CF"
+  },
+  {
+   "name": "Flex_neck",
+   "volume_mm3": 1325.4144414364844,
+   "color": "#374553"
+  },
+  {
+   "name": "Signal_bundle",
+   "volume_mm3": 65.46325107844268,
+   "color": "#EB7635"
+  },
+  {
+   "name": "Plate_lock_M2_0",
+   "volume_mm3": 12.566370614359856,
+   "color": "#FFB741"
+  },
+  {
+   "name": "Plate_lock_M2_1",
+   "volume_mm3": 12.566370614359196,
+   "color": "#FFB741"
+  },
+  {
+   "name": "Plate_lock_M2_2",
+   "volume_mm3": 12.566370614365297,
+   "color": "#FFB741"
+  },
+  {
+   "name": "Motor_lock_0",
+   "volume_mm3": 10.053096491487304,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Motor_lock_120",
+   "volume_mm3": 10.053096491486967,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Motor_lock_240",
+   "volume_mm3": 10.053096491483485,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Bulkhead",
+   "volume_mm3": 3964.705457229979,
+   "color": "#E1E5E2"
+  },
+  {
+   "name": "Bearing_plate",
+   "volume_mm3": 2442.2541929550507,
+   "color": "#E1E5E2"
+  },
+  {
+   "name": "PTFE_fairlead_0",
+   "volume_mm3": 11.143706418048327,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Planetary_0",
+   "volume_mm3": 657.3782627636643,
+   "color": "#71889B"
+  },
+  {
+   "name": "Motor_D_0",
+   "volume_mm3": 15.290120988438758,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Winch_drum_0",
+   "volume_mm3": 67.45799989571594,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Tendon_0",
+   "volume_mm3": 4.326038011977409,
+   "color": "#FFB741"
+  },
+  {
+   "name": "PTFE_fairlead_1",
+   "volume_mm3": 11.143706418048321,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Planetary_1",
+   "volume_mm3": 657.3782627636645,
+   "color": "#71889B"
+  },
+  {
+   "name": "Motor_D_1",
+   "volume_mm3": 15.290120988435167,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Winch_drum_1",
+   "volume_mm3": 67.45799989572029,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Tendon_1",
+   "volume_mm3": 4.326038011977927,
+   "color": "#FFB741"
+  },
+  {
+   "name": "PTFE_fairlead_2",
+   "volume_mm3": 11.14370641804831,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Planetary_2",
+   "volume_mm3": 657.3782627636643,
+   "color": "#71889B"
+  },
+  {
+   "name": "Motor_D_2",
+   "volume_mm3": 15.290120988440357,
+   "color": "#98A7B4"
+  },
+  {
+   "name": "Winch_drum_2",
+   "volume_mm3": 67.45799989571533,
+   "color": "#DDA150"
+  },
+  {
+   "name": "Tendon_2",
+   "volume_mm3": 4.326038011976701,
+   "color": "#FFB741"
+  },
+  {
+   "name": "Bellows",
+   "volume_mm3": 2204.806638002963,
+   "color": "#242F39"
+  },
+  {
+   "name": "Lamp_0",
+   "volume_mm3": 49.84547436646823,
+   "color": "#FFB741"
+  },
+  {
+   "name": "Lamp_1",
+   "volume_mm3": 49.84547436646824,
+   "color": "#FFB741"
+  },
+  {
+   "name": "Lamp_2",
+   "volume_mm3": 49.845474366468224,
+   "color": "#FFB741"
+  },
+  {
+   "name": "Lamp_3",
+   "volume_mm3": 49.845474366468224,
+   "color": "#FFB741"
+  },
+  {
+   "name": "Clear_window",
+   "volume_mm3": 208.67243803306818,
+   "color": "#2A586B"
+  },
+  {
+   "name": "Dome",
+   "volume_mm3": 6756.342968822498,
+   "color": "#E1E5E2"
+  },
+  {
+   "name": "Camera",
+   "volume_mm3": 2102.0707511102646,
+   "color": "#242F39"
+  },
+  {
+   "name": "Steering_can",
+   "volume_mm3": 5335.354209709696,
+   "color": "#DFE6E5"
+  }
+ ]
+}
